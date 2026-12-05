@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladon · __TITLE__</title>
+<link rel="icon" href="__FAVICON__">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@700;800&family=Martian+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Ladon: one dark world. Blackletter for names and numbers, mono for data. */
+  --bg:#080405; --panel:#110a0d; --panel-2:#160c11; --line:#2a161d; --line-soft:#1d0f14;
+  --ink:#f3e8ea; --muted:#a8919a; --soft:#c9b4bb;
+  --brand:#c8102e; --gold:#c9a052; --gold-soft:#e7c27a;
+  --crit:#f0325b; --high:#ff7a45; --med:#e3a81e; --low:#6fbf7a;
+  --disp:'Grenze Gotisch', Georgia, serif; --mono:'Martian Mono', ui-monospace, Consolas, monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:13px;line-height:1.55}
+a{color:#ff7a8a}a:hover{color:#ffa3ae}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.disp{font-family:var(--disp);font-weight:800;line-height:1}
+.lab{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.chip{display:inline-block;font-size:9.5px;font-weight:600;letter-spacing:.07em;border-radius:5px;padding:2px 7px;white-space:nowrap}
+.c-exp{background:#6e0a1a;color:#ffd7de}.c-ran{background:var(--high);color:#170805}
+.c-msf{background:#3a1d4a;color:#e6d2ff}.c-poc{background:#2c1d3a;color:#d9c7f0}
+.c-new{background:var(--gold);color:#1a0f04}.c-esc{background:var(--crit);color:#170306}
+.c-net{background:#2a1418;color:#ffb3bd;border:1px solid #5a2430}.c-loc{background:#1d1418;color:var(--muted);border:1px solid #33222a}
+.c-due{background:#1d1418;color:var(--soft);border:1px solid #33222a}.c-over{background:#4a0a14;color:#ffc3cc}
+.c-epss{background:#24170a;color:var(--gold-soft);border:1px solid #4a3818}
+.sev{font-size:9.5px;font-weight:600;letter-spacing:.08em;border-radius:5px;padding:3px 8px;min-width:68px;text-align:center;color:#120609;flex:none}
+.s-CRITICAL{background:var(--crit)}.s-HIGH{background:var(--high)}.s-MEDIUM{background:var(--med)}.s-LOW{background:var(--low)}.s-UNKNOWN,.s-INFO{background:#5a4a50;color:var(--ink)}
+nav{border-bottom:1px solid #241318;background:#0b0507;position:relative}
+nav .wrap{display:flex;align-items:center;gap:24px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand svg{width:40px;height:40px;display:block}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--muted);border-radius:8px;padding:8px 12px;font-size:12px}
+.links a:hover{color:var(--ink);background:#1d0d13}
+.pill{font-size:10px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 11px;border:1px solid #3a2028;color:var(--muted)}
+main{display:flex;flex-direction:column;gap:28px;padding-top:34px;padding-bottom:56px}
+header.dev{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap}
+header.dev h1{font-size:56px;margin:8px 0 10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;border-radius:10px;padding:0 18px;font-size:12px;text-decoration:none;cursor:pointer}
+.btn-ghost{border:1px solid #3a2028;color:var(--ink);background:none}
+.btn-red{border:0;background:var(--brand);color:#fff;font-weight:600}
+.row{display:flex;gap:16px;flex-wrap:wrap}
+.gauge{display:grid;place-items:center;flex:none}
+.gauge>*{grid-area:1/1}
+.tile{flex:1 1 140px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.tile .n{font-family:var(--disp);font-weight:800;font-size:44px;line-height:1;font-variant-numeric:tabular-nums}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0}
+.bar .k{width:96px;font-size:11.5px}
+.bar .t{flex:1;height:8px;background:var(--line-soft);border-radius:4px;overflow:hidden}
+.bar .t span{display:block;height:100%}
+.bar .v{width:34px;text-align:right;font-size:11.5px;color:var(--muted)}
+.banner{display:flex;gap:14px;align-items:center;background:#1a080d;border:1px solid #5a1424;border-radius:14px;padding:16px 20px;flex-wrap:wrap}
+.plan{background:#14100a;border:1px solid #4a3818;border-radius:16px;padding:20px 22px}
+.plan h3{font-family:var(--disp);font-weight:700;font-size:26px;line-height:1.15;color:var(--gold-soft);margin:0 0 8px}
+.cols{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.colmain{flex:999 1 620px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.colside{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px}
+h2.sec{font-family:var(--disp);font-weight:800;font-size:34px;line-height:1;margin:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{cursor:pointer;font-size:12px;border-radius:9px;padding:10px 14px;min-height:40px;border:1px solid #3a2028;background:var(--panel);color:var(--muted)}
+.filters button[aria-pressed="true"]{border-color:var(--brand);background:#2a0a12;color:var(--ink)}
+.grp{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.grp>button{width:100%;background:none;border:0;text-align:left;cursor:pointer;padding:16px 18px;display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.grp>button:hover{background:var(--panel-2)}
+.grp .nm{display:block;font-family:var(--disp);font-weight:700;font-size:24px;line-height:1.1}
+.grp .sub{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}
+.grp .pri{font-size:11.5px;color:var(--muted);border:1px solid #3a2028;border-radius:8px;padding:5px 9px}
+.grp .pri b{color:var(--ink)}
+.chev{flex:none;transition:transform .15s}
+.grp.open .chev{transform:rotate(90deg)}
+.grp .body{display:none;border-top:1px solid #241318}
+.grp.open .body{display:block}
+.fix{padding:12px 18px;font-size:12px;color:var(--gold);border-bottom:1px solid #241318}
+.cve{padding:14px 18px;border-bottom:1px solid var(--line-soft);display:flex;flex-direction:column;gap:7px}
+.cve:last-child{border-bottom:0}
+.cve .top{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.cve .id{font-weight:600;font-size:12.5px}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.cve .desc{font-size:12px;color:var(--muted)}
+.cve .why{font-size:11px;color:var(--soft)}
+.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #3a2028;border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+.tbl{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.cfg{display:flex;gap:14px;padding:16px 18px;border-bottom:1px solid var(--line-soft);flex-wrap:wrap}
+.cfg:last-child{border-bottom:0}
+.cfg code{display:block;margin-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--gold-soft);background:#0c0608;border:1px solid var(--line-soft);border-radius:8px;padding:8px 10px;white-space:pre-wrap;word-break:break-word}
+footer{border-top:1px solid #241318;padding-top:18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+footer svg{width:24px;height:24px}
+@media (max-width:640px){header.dev h1{font-size:40px}.grp .nm{font-size:20px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{nav .links,.filters,.btn{display:none!important}.grp .body{display:block!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top" aria-label="Ladon">__EMBLEM__<span class="disp" style="font-size:32px">Ladon</span></a>
+  <div class="links">
+    <a href="#findings">Findings</a><a href="#windows">Windows updates</a>
+    <a href="#lifecycle">Unsupported software</a><a href="#config">Configuration</a>
+  </div>
+  <span style="flex:1"></span>
+  <span class="pill" id="modePill"></span>
+</div></nav>
+
+<main class="wrap" id="top">
+  <header class="dev">
+    <div style="flex:1 1 420px;min-width:0">
+      <div class="lab" id="devLabel"></div>
+      <h1 class="disp" id="devName"></h1>
+      <div style="font-size:12px;color:var(--muted)" id="devMeta"></div>
+    </div>
+    <div class="row" style="gap:10px">
+      <a class="btn btn-ghost" id="csvLink" href="#">Download CSV</a>
+      <button class="btn btn-red" type="button" onclick="window.print()">Print or save PDF</button>
+    </div>
+  </header>
+
+  <section class="row" aria-label="Summary">
+    <div class="card" style="flex:1 1 300px;display:flex;align-items:center;gap:20px">
+      <div class="gauge" id="gauge"></div>
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <div class="lab">Device risk</div>
+        <div class="disp" id="verdict" style="font-size:30px;font-weight:700"></div>
+        <div style="font-size:11.5px;color:var(--muted)" id="riskDelta"></div>
+      </div>
+    </div>
+    <div class="row" style="flex:2 1 420px">
+      <div class="tile"><div class="n" id="tCves"></div><div class="lab" style="margin-top:8px">CVEs found</div></div>
+      <div class="tile" style="background:#160a0e;border-color:#4a1622"><div class="n" id="tExp" style="color:var(--crit)"></div><div class="lab" style="margin-top:8px">Actively exploited</div></div>
+      <div class="tile"><div class="n" id="tOver" style="color:var(--high)"></div><div class="lab" style="margin-top:8px">Past due</div></div>
+      <div class="tile"><div class="n" id="tNew" style="color:var(--gold)"></div><div class="lab" style="margin-top:8px">New this scan</div></div>
+    </div>
+  </section>
+
+  <div class="banner" id="expBanner" role="alert" hidden>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 2 20h20L12 3Z" stroke="#f0325b" stroke-width="1.8"/><path d="M12 10v4m0 3v.1" stroke="#f0325b" stroke-width="2" stroke-linecap="round"/></svg>
+    <div style="flex:1 1 300px" id="expText"></div>
+  </div>
+
+  <div class="plan" id="plan" hidden></div>
+
+  <div class="cols" id="findings">
+    <section class="colmain" aria-labelledby="remH">
+      <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap">
+        <h2 class="sec" id="remH">Remediate first</h2>
+        <span style="font-size:11.5px;color:var(--muted)">grouped by software · ranked by priority</span>
+      </div>
+      <div class="filters" role="group" aria-label="Filter findings" id="filters"></div>
+      <div id="groups"></div>
+    </section>
+    <aside class="colside">
+      <div class="card"><div class="lab" style="margin-bottom:12px">Why this score</div><div id="why"></div></div>
+      <div class="card"><div class="lab" style="margin-bottom:12px">Risk over recent scans</div><div id="trend"></div></div>
+      <div class="card"><div class="lab" style="margin-bottom:8px">By severity</div><div id="sev"></div></div>
+      <div class="card"><div class="lab" style="margin-bottom:10px">Listening on the network</div><div id="ports"></div></div>
+      <div class="card" id="resolvedCard" hidden><div class="lab" style="margin-bottom:10px">Resolved since last scan</div><div id="resolved"></div></div>
+    </aside>
+  </div>
+
+  <section id="windows" style="display:flex;flex-direction:column;gap:14px">
+    <h2 class="sec">Windows updates</h2>
+    <div class="card" id="winCard"></div>
+  </section>
+
+  <section id="lifecycle" style="display:flex;flex-direction:column;gap:14px">
+    <h2 class="sec">Unsupported software</h2>
+    <div id="eol"></div>
+  </section>
+
+  <section id="config" style="display:flex;flex-direction:column;gap:14px">
+    <h2 class="sec">Configuration</h2>
+    <div class="tbl" id="cfg"></div>
+  </section>
+
+  <footer>__EMBLEM__<span style="flex:1 1 300px">Ladon · NVD, CISA KEV, FIRST EPSS, Microsoft MSRC, the Metasploit module index and endoflife.date (CC BY-SA). Identification only: nothing was exploited. Verify high-impact findings before acting.</span></footer>
+</main>
+
+<script id="data" type="application/json">/*__DATA__*/null</script>
+<script>
+(function(){
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SEVC = {CRITICAL:'#f0325b',HIGH:'#ff7a45',MEDIUM:'#e3a81e',LOW:'#6fbf7a',UNKNOWN:'#6b5a60'};
+const riskCol = r => r>=80?'#f0325b':r>=60?'#ff7a45':r>=40?'#e3a81e':'#6fbf7a';
+const fmtDate = s => { if(!s) return ''; const d=new Date(s+'T00:00:00'); return isNaN(d)?s:d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}); };
+const os = D.os || {};
+
+// header
+$('devLabel').textContent = (D.criticality||'normal') + ' criticality';
+$('devName').textContent = D.device_tag || D.device || 'Device';
+$('devMeta').textContent = [os.product && (os.product+' '+(os.feature_release||'')).trim(),
+  os.full_build && ('build '+os.full_build), D.software_count+' apps', D.port_count+' listening ports',
+  'scanned '+fmtDate((D.scanned_at||'').slice(0,10))].filter(Boolean).join(' · ');
+$('modePill').textContent = D.mode==='live' ? 'Live NVD scan' : 'Offline scan';
+$('csvLink').href = '__CSV__';
+
+// gauge
+const r = D.device_risk||0, col = riskCol(r), C = 2*Math.PI*52;
+$('gauge').innerHTML = `<svg width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Device risk ${r} out of 100">
+  <circle cx="64" cy="64" r="52" fill="none" stroke="#2a1620" stroke-width="11"/>
+  <circle cx="64" cy="64" r="52" fill="none" stroke="${col}" stroke-width="11" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-Math.min(r,100)/100)}" transform="rotate(-90 64 64)"/></svg>
+  <div style="text-align:center"><div class="disp" style="font-size:44px;color:${col}">${Math.round(r)}</div><div style="font-size:10px;color:var(--muted)">/ 100</div></div>`;
+$('verdict').textContent = r>=80?'Critical exposure':r>=60?'High exposure':r>=40?'Moderate exposure':'Low exposure';
+$('verdict').style.color = col;
+const tr = D.trend||[];
+if (tr.length>1){ const d = Math.round(r - (tr[tr.length-2].risk||0)); $('riskDelta').textContent = d===0?'No change since last scan':(d>0?'Up ':'Down ')+Math.abs(d)+' since last scan'; }
+else $('riskDelta').textContent = 'First scan of this device';
+
+// tiles
+$('tCves').textContent = D.finding_count; $('tExp').textContent = D.exploited_count;
+$('tOver').textContent = D.overdue_count; $('tNew').textContent = D.new_count;
+if (D.exploited_count>0){ $('expBanner').hidden=false;
+  const ran = D.findings.filter(f=>f.kev && String(f.kev.ransomware).toLowerCase()==='known').length;
+  $('expText').innerHTML = `<span class="disp" style="font-size:22px;font-weight:700">${D.exploited_count} of these vulnerabilities are being exploited right now.</span> <span style="color:var(--soft);font-size:12px">They're on CISA's Known Exploited Vulnerabilities list or flagged by Microsoft${ran?`, and ${ran} are used by ransomware groups`:''}. They have a 7-day deadline.</span>`; }
+
+// fix-first plan
+const P = D.plan;
+if (P && P.groups && P.groups.length){ $('plan').hidden=false;
+  const list = P.groups.map(esc).join(', ').replace(/, ([^,]*)$/, ' and $1');
+  $('plan').innerHTML = `<h3>Fix these first: ${list}</h3>
+  <p style="margin:0;font-size:12.5px;color:var(--soft)">Updating them removes ${P.removes} of ${D.finding_count} CVEs, including ${P.removes_exploited} of the ${D.exploited_count} being exploited.
+  Device risk goes from <b style="color:var(--ink)">${Math.round(P.risk_now)}</b> to <b style="color:var(--ink)">${Math.round(P.risk_after_updates)}</b>${P.serious_settings?`, and to <b style="color:var(--ink)">${Math.round(P.risk_after_settings)}</b> once the ${P.serious_settings} high-severity settings below are fixed`:''}.</p>`; }
+
+// findings
+const FILTERS = [['all','All'],['exploited','Exploited'],['critical','Critical'],['overdue','Past due'],['new','New'],['remote','Remote, no login']];
+let filter = 'all'; const open = new Set();
+const groups = D.groups||[]; if (groups[0]) open.add(groups[0].key);
+const keep = f => filter==='all' || (filter==='exploited'&&f.exploited) || (filter==='critical'&&f.cvss_severity==='CRITICAL')
+  || (filter==='overdue'&&f.due_in_days<0) || (filter==='new'&&(f.status==='new'||f.status==='escalated'))
+  || (filter==='remote'&&f.attack_vector==='Network'&&f.privileges==='None'&&f.user_interaction==='None');
+function chips(f){
+  const c=[];
+  if (f.kev) c.push('<span class="chip c-exp">EXPLOITED · KEV</span>');
+  else if (f.ms_exploited) c.push('<span class="chip c-exp">EXPLOITED · MICROSOFT</span>');
+  if (f.kev && String(f.kev.ransomware).toLowerCase()==='known') c.push('<span class="chip c-ran">RANSOMWARE</span>');
+  if (f.exploit==='metasploit') c.push('<span class="chip c-msf">METASPLOIT MODULE</span>');
+  else if (f.exploit==='public') c.push('<span class="chip c-poc">PUBLIC EXPLOIT</span>');
+  if (f.epss!=null) c.push(`<span class="chip c-epss" title="Probability of exploitation in the next 30 days (FIRST EPSS)">EPSS ${(f.epss*100).toFixed(f.epss<0.1?1:0)}%</span>`);
+  if (f.attack_vector==='Network') c.push(`<span class="chip c-net">NETWORK${f.privileges==='None'?' · NO LOGIN':''}${f.user_interaction==='None'?' · NO CLICK':''}</span>`);
+  else if (f.attack_vector) c.push(`<span class="chip c-loc">${esc(f.attack_vector.toUpperCase())}${f.user_interaction==='Required'?' · USER ACTION':''}</span>`);
+  if (f.status==='new') c.push('<span class="chip c-new">NEW</span>');
+  if (f.status==='escalated') c.push('<span class="chip c-esc">NOW EXPLOITED</span>');
+  c.push(f.due_in_days<0?`<span class="chip c-over">${-f.due_in_days}D PAST DUE</span>`:`<span class="chip c-due">DUE ${esc(fmtDate(f.due).toUpperCase())}</span>`);
+  return c.join(' ');
+}
+function renderFilters(){
+  $('filters').innerHTML = FILTERS.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===filter}">${l}</button>`).join('');
+}
+function renderGroups(){
+  const host = $('groups'); let html='';
+  for (const g of groups){
+    const fs = D.findings.filter(f=>f.group===g.key && keep(f));
+    if (!fs.length) continue;
+    const isOpen = open.has(g.key);
+    const exp = fs.filter(f=>f.exploited).length;
+    html += `<div class="grp${isOpen?' open':''}"><button type="button" data-g="${esc(g.key)}" aria-expanded="${isOpen}">
+      <span class="sev s-${esc(g.worst)}">${esc(g.worst)}</span>
+      <span style="flex:1 1 240px;min-width:0"><span class="nm">${esc(g.software)}</span>
+      <span class="sub">${g.kind==='os'?'build ':'v'}${esc(g.installed_version)} · ${fs.length} CVE${fs.length>1?'s':''} · ${exp} exploited${g.exposed?' · <span style="color:#ffb3bd">listening on the network</span>':''}</span></span>
+      <span class="pri">pri <b>${Math.round(g.max_priority)}</b></span>
+      <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="#a8919a" stroke-width="2" stroke-linecap="round"/></svg>
+    </button><div class="body"><div class="fix">Fix: ${esc(g.fix)}</div>${fs.map(f=>`
+      <div class="cve"><div class="top"><span class="dot" style="background:${SEVC[f.cvss_severity]||SEVC.UNKNOWN}"></span>
+        <a class="id" href="${esc((f.references||[])[0]||('https://nvd.nist.gov/vuln/detail/'+f.cve_id))}" target="_blank" rel="noopener">${esc(f.cve_id)}</a>
+        <span style="font-size:11.5px;color:var(--soft)">${f.cvss_score??'–'} ${esc(f.cvss_severity)}</span>
+        <span style="font-size:11.5px;color:var(--muted)">pri ${Math.round(f.priority)}</span>
+        ${f.weakness?`<span style="font-size:11.5px;color:var(--soft)">· ${esc(f.weakness)}</span>`:''}
+        ${f.age_days!=null?`<span style="font-size:11.5px;color:var(--muted)">· public ${f.age_days} days</span>`:''}</div>
+        <div>${chips(f)}</div>
+        <div class="desc">${esc(f.description)}</div>
+        ${f.reasons&&f.reasons.length?`<div class="why">Why it ranks here: ${esc(f.reasons.join('; '))}.</div>`:''}
+      </div>`).join('')}</div></div>`;
+  }
+  host.innerHTML = html || '<div class="empty">No findings match this filter.</div>';
+}
+renderFilters(); renderGroups();
+$('filters').addEventListener('click', e=>{ const b=e.target.closest('button'); if(!b) return; filter=b.dataset.f; renderFilters(); renderGroups(); });
+$('groups').addEventListener('click', e=>{ const b=e.target.closest('button[data-g]'); if(!b) return; const k=b.dataset.g; open.has(k)?open.delete(k):open.add(k); renderGroups(); });
+
+// why this score
+const RB = D.risk_breakdown||{}, MAX = {vulnerabilities:70, exploited:45, unsupported_software:35, configuration:35};
+const LBL = {vulnerabilities:'Vulnerabilities', exploited:'Exploited', unsupported_software:'Unsupported', configuration:'Settings'};
+$('why').innerHTML = Object.keys(MAX).map(k=>`<div class="bar"><span class="k">${LBL[k]}</span><span class="t"><span style="width:${Math.min(100,(RB[k]||0)/MAX[k]*100)}%;background:${k==='exploited'?'#f0325b':k==='configuration'?'#c9a052':k==='unsupported_software'?'#ff7a45':'#c8102e'}"></span></span><span class="v">${Math.round(RB[k]||0)}</span></div>`).join('')
+  + `<div style="font-size:11px;color:var(--muted);margin-top:10px">Each bar is that factor's share of the risk (max ${Object.values(MAX).join(' / ')}). They combine like independent risks, weighted by device criticality.</div>`;
+
+// trend
+(function(){
+  const pts = tr.filter(t=>t.risk!=null); const W=260,H=90;
+  if (pts.length<2){ $('trend').innerHTML=`<div style="font-size:12px;color:var(--muted)">Trend appears after the second scan of this device.</div>`; return; }
+  const x = i => 6 + i*(W-12)/(pts.length-1), y = v => 80 - (v/100)*66;
+  const line = pts.map((p,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(p.risk).toFixed(1)}`).join(' ');
+  const last = pts[pts.length-1];
+  $('trend').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Risk went from ${pts[0].risk} to ${last.risk}">
+    <path d="M0 80 H${W} M0 47 H${W} M0 14 H${W}" stroke="#24131a"/>
+    <path d="${line} L${x(pts.length-1)} 80 L6 80 Z" fill="${riskCol(last.risk)}" fill-opacity=".12"/>
+    <path d="${line}" fill="none" stroke="${riskCol(last.risk)}" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="${x(pts.length-1)}" cy="${y(last.risk)}" r="4" fill="${riskCol(last.risk)}"/></svg>
+    <div style="display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin-top:6px"><span>${esc(fmtDate(pts[0].date))} · ${Math.round(pts[0].risk)}</span><span>${esc(fmtDate(last.date))} · ${Math.round(last.risk)}</span></div>`;
+})();
+
+// severity
+const SC = D.severity_counts||{}, mx = Math.max(1,...Object.values(SC));
+$('sev').innerHTML = ['CRITICAL','HIGH','MEDIUM','LOW'].map(s=>`<div class="bar"><span class="k">${s[0]+s.slice(1).toLowerCase()}</span><span class="t"><span style="width:${(SC[s]||0)/mx*100}%;background:${SEVC[s]}"></span></span><span class="v">${SC[s]||0}</span></div>`).join('');
+
+// ports
+const WELL = {'21':'FTP','22':'SSH','23':'Telnet','25':'SMTP','80':'HTTP','135':'RPC','139':'NetBIOS','443':'HTTPS','445':'SMB','1433':'SQL Server','3306':'MySQL','3389':'Remote Desktop','5900':'VNC','5938':'TeamViewer','5985':'WinRM','8080':'HTTP alt'};
+const RISKY = new Set(['21','23','445','3389','5900','1433','3306','5985','139']);
+const ports = (D.exposed_ports||[]).filter(p=>p.proto==='TCP').slice(0,14);
+$('ports').innerHTML = ports.length ? ports.map(p=>`<div style="display:flex;gap:10px;font-size:12px;padding:4px 0"><span style="width:52px;color:${RISKY.has(p.port)?'#ffb3bd':'var(--ink)'}">${esc(p.port)}</span><span style="flex:1;color:var(--muted)">${esc(WELL[p.port]||'')}${p.process?` · ${esc(p.process)}`:''}</span></div>`).join('') : '<div style="font-size:12px;color:var(--muted)">No TCP services listening.</div>';
+
+// resolved
+if ((D.resolved||[]).length){ $('resolvedCard').hidden=false;
+  $('resolved').innerHTML = D.resolved.slice(0,12).map(x=>`<div style="padding:4px 0"><a href="https://nvd.nist.gov/vuln/detail/${esc(x.cve_id)}" target="_blank" rel="noopener" style="color:#6fbf7a;font-size:12px">${esc(x.cve_id)}</a><div style="font-size:11.5px;color:var(--muted)">${esc(x.software)}</div></div>`).join(''); }
+
+// windows updates
+const W = D.os_patches||{};
+if (W.status==='ok'){
+  const behind = W.months_missing||0;
+  $('winCard').innerHTML = `<div class="row" style="gap:28px;align-items:center">
+    <div><div class="lab">Installed build</div><div class="disp" style="font-size:30px;margin-top:6px">${esc(W.installed_build)}</div></div>
+    <div><div class="lab">Latest fix seen</div><div class="disp" style="font-size:30px;margin-top:6px;color:${behind?'#ff7a45':'#6fbf7a'}">${esc(W.latest_build||'–')}</div></div>
+    <div style="flex:1 1 260px;font-size:12.5px;color:var(--soft)">${behind?`Missing fixes from <b style="color:var(--ink)">${behind}</b> of the last ${W.months_checked} Patch Tuesdays: <b style="color:var(--ink)">${W.missing_count}</b> CVEs, listed under Remediate first. Install <b style="color:var(--gold-soft)">${esc(W.latest_kb||'the latest cumulative update')}</b> or newer; cumulative updates include every earlier fix.`:'Fully up to date with the Patch Tuesday releases checked.'}</div></div>`;
+} else {
+  $('winCard').innerHTML = `<div style="font-size:12.5px;color:var(--soft)">${esc(W.note||'Windows patch level was not checked on this scan.')}</div>`;
+}
+
+// end of life
+const E = D.eol||[];
+const ST = {eol:['END OF LIFE','c-exp'], esu:['PAID ESU ONLY','c-ran'], ending:['ENDING SOON','c-epss']};
+$('eol').innerHTML = E.length ? `<div class="tbl"><table><thead><tr><th>Software</th><th>Release</th><th>Status</th><th>Support ended</th><th>What it means</th></tr></thead><tbody>${E.map(e=>`<tr>
+  <td><span class="disp" style="font-size:20px;font-weight:700">${esc(e.software)}</span><div style="color:var(--muted);font-size:11px">${esc(e.installed_version||'')}</div></td>
+  <td>${esc(e.release)}</td><td><span class="chip ${ST[e.status][1]}">${ST[e.status][0]}</span></td>
+  <td>${esc(fmtDate(e.eol_date))}${e.days_past_eol?`<div style="color:var(--muted);font-size:11px">${e.days_past_eol} days ago</div>`:''}</td>
+  <td style="color:var(--soft)">${esc(e.note)}</td></tr>`).join('')}</tbody></table></div>`
+  : '<div class="card" style="font-size:12.5px;color:var(--soft)">Everything checked is still supported by its vendor.</div>';
+
+// configuration
+const CF = D.config||[];
+$('cfg').innerHTML = CF.length ? CF.map(c=>`<div class="cfg"><span class="sev s-${esc(c.severity)}" style="align-self:flex-start">${esc(c.severity)}</span>
+  <div style="flex:1 1 300px;min-width:0"><div class="disp" style="font-size:22px;font-weight:700">${esc(c.title)}</div>
+  <div style="font-size:12px;color:var(--muted);margin-top:4px">${esc(c.detail)}</div><code>${esc(c.fix)}</code></div></div>`).join('')
+  : '<div style="padding:18px;font-size:12.5px;color:var(--soft)">No risky settings found.</div>';
+})();
+</script>
+</body>
+</html>

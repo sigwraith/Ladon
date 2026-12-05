@@ -1,0 +1,3825 @@
+{
+ "_comment": "End-of-life data from endoflife.date (CC BY-SA 4.0).",
+ "built": "2026-11-18",
+ "products": {
+  "windows": {
+   "title": "Microsoft Windows",
+   "releases": [
+    {
+     "releaseCycle": "11-26h2-e",
+     "releaseLabel": "11 26H2 (E)",
+     "releaseDate": "2026-09-29",
+     "eoas": "2029-10-09",
+     "eol": "2029-10-09",
+     "latest": "10.0.26300"
+    },
+    {
+     "releaseCycle": "11-26h2-w",
+     "releaseLabel": "11 26H2 (W)",
+     "releaseDate": "2026-09-29",
+     "eoas": "2028-10-10",
+     "eol": "2028-10-10",
+     "latest": "10.0.26300"
+    },
+    {
+     "releaseCycle": "11-26h1-e",
+     "releaseLabel": "11 26H1 (E)",
+     "releaseDate": "2026-02-10",
+     "eoas": "2029-03-13",
+     "eol": "2029-03-13",
+     "latest": "10.0.28000"
+    },
+    {
+     "releaseCycle": "11-26h1-w",
+     "releaseLabel": "11 26H1 (W)",
+     "releaseDate": "2026-02-10",
+     "eoas": "2028-03-14",
+     "eol": "2028-03-14",
+     "latest": "10.0.28000"
+    },
+    {
+     "releaseCycle": "11-25h2-e",
+     "releaseLabel": "11 25H2 (E)",
+     "releaseDate": "2025-09-30",
+     "eoas": "2028-10-10",
+     "eol": "2028-10-10",
+     "latest": "10.0.26200"
+    },
+    {
+     "releaseCycle": "11-25h2-w",
+     "releaseLabel": "11 25H2 (W)",
+     "releaseDate": "2025-09-30",
+     "eoas": "2027-10-12",
+     "eol": "2027-10-12",
+     "latest": "10.0.26200"
+    },
+    {
+     "releaseCycle": "11-24h2-iot-lts",
+     "releaseLabel": "11 24H2 IoT",
+     "releaseDate": "2024-10-01",
+     "eoas": "2029-10-09",
+     "eol": "2034-10-10",
+     "latest": "10.0.26100",
+     "lts": true
+    },
+    {
+     "releaseCycle": "11-24h2-e-lts",
+     "releaseLabel": "11 24H2 (E)",
+     "releaseDate": "2024-10-01",
+     "eoas": "2029-10-09",
+     "eol": "2029-10-09",
+     "latest": "10.0.26100",
+     "lts": true
+    },
+    {
+     "releaseCycle": "11-24h2-e",
+     "releaseLabel": "11 24H2 (E)",
+     "releaseDate": "2024-10-01",
+     "eoas": "2027-10-12",
+     "eol": "2027-10-12",
+     "latest": "10.0.26100"
+    },
+    {
+     "releaseCycle": "11-24h2-w",
+     "releaseLabel": "11 24H2 (W)",
+     "releaseDate": "2024-10-01",
+     "eoas": "2026-10-13",
+     "eol": "2026-10-13",
+     "latest": "10.0.26100"
+    },
+    {
+     "releaseCycle": "11-23h2-e",
+     "releaseLabel": "11 23H2 (E)",
+     "releaseDate": "2023-10-31",
+     "eoas": "2026-11-10",
+     "eol": "2026-11-10",
+     "latest": "10.0.22631"
+    },
+    {
+     "releaseCycle": "11-23h2-w",
+     "releaseLabel": "11 23H2 (W)",
+     "releaseDate": "2023-10-31",
+     "eoas": "2025-11-11",
+     "eol": "2025-11-11",
+     "latest": "10.0.22631"
+    },
+    {
+     "releaseCycle": "10-22h2",
+     "releaseLabel": "10 22H2",
+     "releaseDate": "2022-10-18",
+     "eoas": "2025-10-14",
+     "eol": "2025-10-14",
+     "eoes": "2028-10-10",
+     "latest": "10.0.19045"
+    },
+    {
+     "releaseCycle": "11-22h2-e",
+     "releaseLabel": "11 22H2 (E)",
+     "releaseDate": "2022-09-20",
+     "eoas": "2025-10-14",
+     "eol": "2025-10-14",
+     "latest": "10.0.22621"
+    },
+    {
+     "releaseCycle": "11-22h2-w",
+     "releaseLabel": "11 22H2 (W)",
+     "releaseDate": "2022-09-20",
+     "eoas": "2024-10-08",
+     "eol": "2024-10-08",
+     "latest": "10.0.22621"
+    },
+    {
+     "releaseCycle": "10-21h2-iot-lts",
+     "releaseLabel": "10 21H2 IoT",
+     "releaseDate": "2021-11-16",
+     "eoas": "2027-01-12",
+     "eol": "2032-01-13",
+     "latest": "10.0.19044",
+     "lts": true
+    },
+    {
+     "releaseCycle": "10-21h2-e-lts",
+     "releaseLabel": "10 21H2 (E)",
+     "releaseDate": "2021-11-16",
+     "eoas": "2027-01-12",
+     "eol": "2027-01-12",
+     "eoes": "2030-01-12",
+     "latest": "10.0.19044",
+     "lts": true
+    },
+    {
+     "releaseCycle": "10-21h2-e",
+     "releaseLabel": "10 21H2 (E)",
+     "releaseDate": "2021-11-16",
+     "eoas": "2024-06-11",
+     "eol": "2024-06-11",
+     "latest": "10.0.19044"
+    },
+    {
+     "releaseCycle": "10-21h2-w",
+     "releaseLabel": "10 21H2 (W)",
+     "releaseDate": "2021-11-16",
+     "eoas": "2023-06-13",
+     "eol": "2023-06-13",
+     "latest": "10.0.19044"
+    },
+    {
+     "releaseCycle": "11-21h2-e",
+     "releaseLabel": "11 21H2 (E)",
+     "releaseDate": "2021-10-04",
+     "eoas": "2024-10-08",
+     "eol": "2024-10-08",
+     "latest": "10.0.22000"
+    },
+    {
+     "releaseCycle": "11-21h2-w",
+     "releaseLabel": "11 21H2 (W)",
+     "releaseDate": "2021-10-04",
+     "eoas": "2023-10-10",
+     "eol": "2023-10-10",
+     "latest": "10.0.22000"
+    },
+    {
+     "releaseCycle": "10-21h1",
+     "releaseLabel": "10 21H1",
+     "releaseDate": "2021-05-18",
+     "eoas": "2022-12-13",
+     "eol": "2022-12-13",
+     "latest": "10.0.19043"
+    },
+    {
+     "releaseCycle": "10-20h2-e",
+     "releaseLabel": "10 20H2 (E)",
+     "releaseDate": "2020-10-20",
+     "eoas": "2023-05-09",
+     "eol": "2023-05-09",
+     "latest": "10.0.19042"
+    },
+    {
+     "releaseCycle": "10-20h2-w",
+     "releaseLabel": "10 20H2 (W)",
+     "releaseDate": "2020-10-20",
+     "eoas": "2022-05-10",
+     "eol": "2022-05-10",
+     "latest": "10.0.19042"
+    },
+    {
+     "releaseCycle": "10-2004",
+     "releaseLabel": "10 2004",
+     "releaseDate": "2020-05-27",
+     "eoas": "2021-12-14",
+     "eol": "2021-12-14",
+     "latest": "10.0.19041"
+    },
+    {
+     "releaseCycle": "10-1909-e",
+     "releaseLabel": "10 1909 (E)",
+     "releaseDate": "2019-11-12",
+     "eoas": "2022-05-10",
+     "eol": "2022-05-10",
+     "latest": "10.0.18363"
+    },
+    {
+     "releaseCycle": "10-1909-w",
+     "releaseLabel": "10 1909 (W)",
+     "releaseDate": "2019-11-12",
+     "eoas": "2021-05-11",
+     "eol": "2021-05-11",
+     "latest": "10.0.18363"
+    },
+    {
+     "releaseCycle": "10-1903",
+     "releaseLabel": "10 1903",
+     "releaseDate": "2019-05-21",
+     "eoas": "2020-12-08",
+     "eol": "2020-12-08",
+     "latest": "10.0.18362"
+    },
+    {
+     "releaseCycle": "10-1809-e-lts",
+     "releaseLabel": "10 1809 (E)",
+     "releaseDate": "2018-11-13",
+     "eoas": "2024-01-09",
+     "eol": "2029-01-09",
+     "latest": "10.0.17763",
+     "lts": true
+    },
+    {
+     "releaseCycle": "10-1809-e",
+     "releaseLabel": "10 1809 (E)",
+     "releaseDate": "2018-11-13",
+     "eoas": "2021-05-11",
+     "eol": "2021-05-11",
+     "latest": "10.0.17763"
+    },
+    {
+     "releaseCycle": "10-1809-w",
+     "releaseLabel": "10 1809 (W)",
+     "releaseDate": "2018-11-13",
+     "eoas": "2020-11-10",
+     "eol": "2020-11-10",
+     "latest": "10.0.17763"
+    },
+    {
+     "releaseCycle": "10-1803-e",
+     "releaseLabel": "10 1803 (E)",
+     "releaseDate": "2018-04-30",
+     "eoas": "2020-05-11",
+     "eol": "2021-05-11",
+     "latest": "10.0.17134"
+    },
+    {
+     "releaseCycle": "10-1803-w",
+     "releaseLabel": "10 1803 (W)",
+     "releaseDate": "2018-04-30",
+     "eoas": "2019-11-12",
+     "eol": "2019-11-12",
+     "latest": "10.0.17134"
+    },
+    {
+     "releaseCycle": "10-1709-e",
+     "releaseLabel": "10 1709 (E)",
+     "releaseDate": "2017-10-17",
+     "eoas": "2020-10-13",
+     "eol": "2020-10-13",
+     "latest": "10.0.16299"
+    },
+    {
+     "releaseCycle": "10-1709-w",
+     "releaseLabel": "10 1709 (W)",
+     "releaseDate": "2017-10-17",
+     "eoas": "2019-04-09",
+     "eol": "2019-04-09",
+     "latest": "10.0.16299"
+    },
+    {
+     "releaseCycle": "10-1703-e",
+     "releaseLabel": "10 1703 (E)",
+     "releaseDate": "2017-04-11",
+     "eoas": "2019-10-08",
+     "eol": "2019-10-08",
+     "latest": "10.0.15063"
+    },
+    {
+     "releaseCycle": "10-1703-w",
+     "releaseLabel": "10 1703 (W)",
+     "releaseDate": "2017-04-11",
+     "eoas": "2018-10-09",
+     "eol": "2018-10-09",
+     "latest": "10.0.15063"
+    },
+    {
+     "releaseCycle": "10-1607-e-lts",
+     "releaseLabel": "10 1607 (E)",
+     "releaseDate": "2016-08-02",
+     "eoas": "2021-10-12",
+     "eol": "2026-10-13",
+     "eoes": "2029-10-13",
+     "latest": "10.0.14393",
+     "lts": true
+    },
+    {
+     "releaseCycle": "10-1607-e",
+     "releaseLabel": "10 1607 (E)",
+     "releaseDate": "2016-08-02",
+     "eoas": "2019-04-09",
+     "eol": "2019-04-09",
+     "latest": "10.0.14393"
+    },
+    {
+     "releaseCycle": "10-1607-w",
+     "releaseLabel": "10 1607 (W)",
+     "releaseDate": "2016-08-02",
+     "eoas": "2018-04-10",
+     "eol": "2018-04-10",
+     "latest": "10.0.14393"
+    },
+    {
+     "releaseCycle": "10-1511",
+     "releaseLabel": "10 1511",
+     "releaseDate": "2015-11-10",
+     "eoas": "2017-10-10",
+     "eol": "2017-10-10",
+     "latest": "10.0.10586"
+    },
+    {
+     "releaseCycle": "10-1507-e-lts",
+     "releaseLabel": "10 1507 (E)",
+     "releaseDate": "2015-07-29",
+     "eoas": "2020-10-13",
+     "eol": "2025-10-14",
+     "latest": "10.0.10240",
+     "lts": true
+    },
+    {
+     "releaseCycle": "10-1507",
+     "releaseLabel": "10 1507",
+     "releaseDate": "2015-07-29",
+     "eoas": "2017-05-09",
+     "eol": "2017-05-09",
+     "latest": "10.0.10240"
+    },
+    {
+     "releaseCycle": "10-1507-iot",
+     "releaseLabel": "10 1507 IOT",
+     "releaseDate": "2015-04-29",
+     "eoas": "2020-11-10",
+     "eol": "2020-11-10",
+     "latest": "10.0.10240",
+     "lts": false
+    },
+    {
+     "releaseCycle": "8.1",
+     "releaseLabel": "8.1",
+     "releaseDate": "2013-11-13",
+     "eoas": "2018-01-09",
+     "eol": "2023-01-10",
+     "latest": "6.3.9600"
+    },
+    {
+     "releaseCycle": "8",
+     "releaseLabel": "8",
+     "releaseDate": "2012-10-30",
+     "eoas": "2016-01-12",
+     "eol": "2016-01-12",
+     "latest": "6.2.9200"
+    },
+    {
+     "releaseCycle": "7-sp1",
+     "releaseLabel": "7 SP1",
+     "releaseDate": "2011-02-22",
+     "eoas": "2015-01-13",
+     "eol": "2020-01-14",
+     "latest": "6.1.7601"
+    },
+    {
+     "releaseCycle": "6-sp2",
+     "releaseLabel": "Vista SP2",
+     "releaseDate": "2009-04-29",
+     "eoas": "2012-04-10",
+     "eol": "2017-04-11",
+     "latest": "6.0.6002"
+    },
+    {
+     "releaseCycle": "5-sp3",
+     "releaseLabel": "XP SP3",
+     "releaseDate": "2008-04-21",
+     "eoas": "2009-04-14",
+     "eol": "2014-04-08",
+     "latest": "5.1.2600"
+    }
+   ]
+  },
+  "windows-server": {
+   "title": "Microsoft Windows Server",
+   "releases": [
+    {
+     "releaseCycle": "2025",
+     "releaseDate": "2024-11-01",
+     "eoas": "2029-11-13",
+     "eol": "2034-11-14",
+     "latest": "10.0.26100",
+     "lts": true
+    },
+    {
+     "releaseCycle": "23h2-ac",
+     "releaseLabel": "Windows Server 23H2 AC",
+     "releaseDate": "2023-10-24",
+     "eoas": "2026-05-12",
+     "eol": "2026-05-12",
+     "latest": "10.0.25398"
+    },
+    {
+     "releaseCycle": "2022",
+     "releaseDate": "2021-08-18",
+     "eoas": "2026-10-13",
+     "eol": "2031-10-14",
+     "latest": "10.0.20348",
+     "lts": true
+    },
+    {
+     "releaseCycle": "20h2-sac",
+     "releaseLabel": "Windows Server 20H2 SAC",
+     "releaseDate": "2020-10-20",
+     "eoas": "2022-08-09",
+     "eol": "2022-08-09",
+     "latest": "10.0.19042"
+    },
+    {
+     "releaseCycle": "2004-sac",
+     "releaseLabel": "Windows Server 2004 SAC",
+     "releaseDate": "2020-05-27",
+     "eoas": "2021-12-14",
+     "eol": "2021-12-14",
+     "latest": "10.0.19041"
+    },
+    {
+     "releaseCycle": "1909-sac",
+     "releaseLabel": "Windows Server 1909 SAC",
+     "releaseDate": "2019-11-12",
+     "eoas": "2021-05-11",
+     "eol": "2021-05-11",
+     "latest": "10.0.18363"
+    },
+    {
+     "releaseCycle": "1903-sac",
+     "releaseLabel": "Windows Server 1903 SAC",
+     "releaseDate": "2019-05-21",
+     "eoas": "2020-12-08",
+     "eol": "2020-12-08",
+     "latest": "10.0.18362"
+    },
+    {
+     "releaseCycle": "1809-sac",
+     "releaseLabel": "Windows Server 1809 SAC",
+     "releaseDate": "2018-11-13",
+     "eoas": "2020-11-10",
+     "eol": "2020-11-10",
+     "latest": "10.0.17763"
+    },
+    {
+     "releaseCycle": "2019",
+     "releaseDate": "2018-11-13",
+     "eoas": "2024-01-09",
+     "eol": "2029-01-09",
+     "latest": "10.0.17763",
+     "lts": true
+    },
+    {
+     "releaseCycle": "1803-sac",
+     "releaseLabel": "Windows Server 1803 SAC",
+     "releaseDate": "2018-04-30",
+     "eoas": "2019-11-12",
+     "eol": "2019-11-12",
+     "latest": "10.0.17134"
+    },
+    {
+     "releaseCycle": "1709-sac",
+     "releaseLabel": "Windows Server 1709 SAC",
+     "releaseDate": "2017-10-17",
+     "eoas": "2019-04-09",
+     "eol": "2019-04-09",
+     "latest": "10.0.16299"
+    },
+    {
+     "releaseCycle": "2016",
+     "releaseDate": "2016-10-15",
+     "eoas": "2022-01-11",
+     "eol": "2027-01-12",
+     "eoes": "2030-01-12",
+     "latest": "10.0.14393",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2012-r2",
+     "releaseLabel": "Windows Server 2012 R2",
+     "releaseDate": "2013-11-25",
+     "eoas": "2018-10-09",
+     "eol": "2023-10-10",
+     "eoes": "2026-10-13",
+     "latest": "6.3.9600",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2012",
+     "releaseDate": "2012-10-30",
+     "eoas": "2018-10-09",
+     "eol": "2023-10-10",
+     "eoes": "2026-10-13",
+     "latest": "6.2.9200",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2008-r2-sp1",
+     "releaseLabel": "Windows Server 2008 R2 SP1",
+     "releaseDate": "2011-02-22",
+     "eoas": "2015-01-13",
+     "eol": "2020-01-14",
+     "eoes": "2023-01-10",
+     "latest": "6.1.7601",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2008-sp2",
+     "releaseLabel": "Windows Server 2008 SP2",
+     "releaseDate": "2009-04-29",
+     "eoas": "2015-01-13",
+     "eol": "2020-01-14",
+     "eoes": "2023-01-10",
+     "latest": "6.0.6003",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2003-sp2",
+     "releaseLabel": "Windows Server 2003 SP2",
+     "releaseDate": "2007-03-13",
+     "eoas": "2010-07-13",
+     "eol": "2015-07-14",
+     "latest": "5.2.3790",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2003-sp1",
+     "releaseLabel": "Windows Server 2003 SP1",
+     "releaseDate": "2005-03-30",
+     "eoas": "2009-04-14",
+     "eol": "2009-04-14",
+     "latest": "5.2.3790",
+     "lts": false
+    },
+    {
+     "releaseCycle": "2003",
+     "releaseDate": "2003-04-24",
+     "eoas": "2007-04-10",
+     "eol": "2007-04-10",
+     "latest": "5.2.3790",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2000",
+     "releaseDate": "2000-02-17",
+     "eoas": "2005-06-30",
+     "eol": "2010-07-13",
+     "latest": "5.0.2195",
+     "lts": true
+    }
+   ]
+  },
+  "office": {
+   "title": "Microsoft Office",
+   "releases": [
+    {
+     "releaseCycle": "2024",
+     "releaseDate": "2024-10-01",
+     "eoas": "2029-10-09",
+     "eol": "2029-10-09"
+    },
+    {
+     "releaseCycle": "2024-ltsc",
+     "releaseLabel": "2024 LTSC",
+     "releaseDate": "2024-09-18",
+     "eoas": "2029-10-09",
+     "eol": "2029-10-09",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2021",
+     "releaseDate": "2021-10-05",
+     "eoas": "2026-10-13",
+     "eol": "2026-10-13"
+    },
+    {
+     "releaseCycle": "2019",
+     "releaseDate": "2018-09-24",
+     "eoas": "2023-10-10",
+     "eol": "2025-10-14"
+    },
+    {
+     "releaseCycle": "2016",
+     "releaseDate": "2015-09-22",
+     "eoas": "2020-10-13",
+     "eol": "2025-10-14"
+    },
+    {
+     "releaseCycle": "2013",
+     "releaseLabel": "2013 SP1",
+     "releaseDate": "2013-01-09",
+     "eoas": "2018-04-10",
+     "eol": "2023-04-11"
+    },
+    {
+     "releaseCycle": "2011-for-mac",
+     "releaseLabel": "2011 for Mac SP3",
+     "releaseDate": "2010-12-09",
+     "eoas": "2017-10-10",
+     "eol": "2017-10-10"
+    },
+    {
+     "releaseCycle": "2010",
+     "releaseLabel": "2010 SP2",
+     "releaseDate": "2010-07-15",
+     "eoas": "2015-10-13",
+     "eol": "2020-10-13"
+    },
+    {
+     "releaseCycle": "2008-for-mac",
+     "releaseLabel": "2008 for Mac SP2",
+     "releaseDate": "2008-01-15",
+     "eoas": "2013-04-09",
+     "eol": "2013-04-09"
+    },
+    {
+     "releaseCycle": "2007",
+     "releaseLabel": "2007 SP3",
+     "releaseDate": "2007-01-27",
+     "eoas": "2012-10-09",
+     "eol": "2017-10-10"
+    }
+   ]
+  },
+  "mssqlserver": {
+   "title": "Microsoft SQL Server",
+   "releases": [
+    {
+     "releaseCycle": "17.0",
+     "releaseLabel": "2025",
+     "releaseDate": "2025-11-18",
+     "eoas": "2031-01-06",
+     "eol": "2036-01-06",
+     "latest": "17.0.5065.9 CU11"
+    },
+    {
+     "releaseCycle": "16.0",
+     "releaseLabel": "2022 '__CODENAME__'",
+     "releaseDate": "2022-11-16",
+     "eoas": "2028-01-11",
+     "eol": "2033-01-11",
+     "latest": "16.0.4325.4 CU28"
+    },
+    {
+     "releaseCycle": "13.0-sp3-acp",
+     "releaseLabel": "2016 SP3 Azure Connect Pack",
+     "releaseDate": "2022-05-19",
+     "eoas": "2026-07-14",
+     "eol": "2026-07-14",
+     "eoes": "2029-07-17",
+     "latest": "13.0.7095.1 Azure Connect pack+GDR"
+    },
+    {
+     "releaseCycle": "13.0-sp3",
+     "releaseLabel": "2016 SP3",
+     "releaseDate": "2021-09-15",
+     "eoas": "2026-07-14",
+     "eol": "2026-07-14",
+     "eoes": "2029-07-17",
+     "latest": "13.0.6500.1 GDR"
+    },
+    {
+     "releaseCycle": "15.0",
+     "releaseLabel": "2019 '__CODENAME__'",
+     "releaseDate": "2019-11-04",
+     "eoas": "2025-02-28",
+     "eol": "2030-01-08",
+     "latest": "15.0.4510.2 CU32+GDR"
+    },
+    {
+     "releaseCycle": "12.0-sp3",
+     "releaseLabel": "2014 '__CODENAME__' SP3",
+     "releaseDate": "2018-10-30",
+     "eoas": "2019-07-09",
+     "eol": "2024-07-09",
+     "eoes": "2027-07-12",
+     "latest": "12.0.6449.1 CU4+GDR"
+    },
+    {
+     "releaseCycle": "13.0-sp2",
+     "releaseLabel": "2016 SP2",
+     "releaseDate": "2018-04-24",
+     "eoas": "2022-10-11",
+     "eol": "2022-10-11",
+     "latest": "13.0.5893.48 CU17+GDR"
+    },
+    {
+     "releaseCycle": "11.0-sp4",
+     "releaseLabel": "2012 '__CODENAME__' SP4",
+     "releaseDate": "2017-10-05",
+     "eoas": "2022-07-12",
+     "eol": "2022-07-12",
+     "eoes": "2025-07-08",
+     "latest": "11.0.7512.11 GDR"
+    },
+    {
+     "releaseCycle": "14.0",
+     "releaseLabel": "2017 '__CODENAME__'",
+     "releaseDate": "2017-09-29",
+     "eoas": "2022-10-11",
+     "eol": "2027-10-12",
+     "latest": "14.0.3570.2 CU31+GDR"
+    },
+    {
+     "releaseCycle": "13.0-sp1",
+     "releaseLabel": "2016 SP1",
+     "releaseDate": "2016-11-16",
+     "eoas": "2019-07-09",
+     "eol": "2019-07-09",
+     "latest": "13.0.4604.0 CU15+GDR"
+    },
+    {
+     "releaseCycle": "12.0-sp2",
+     "releaseLabel": "2014 '__CODENAME__' SP2",
+     "releaseDate": "2016-07-14",
+     "eoas": "2020-01-14",
+     "eol": "2020-01-14",
+     "latest": "12.0.5687.1 CU18"
+    },
+    {
+     "releaseCycle": "13.0",
+     "releaseLabel": "2016",
+     "releaseDate": "2016-06-01",
+     "eoas": "2018-01-09",
+     "eol": "2018-01-09",
+     "latest": "13.0.2218.0 CU9+GDR"
+    },
+    {
+     "releaseCycle": "11.0-sp3",
+     "releaseLabel": "2012 '__CODENAME__' SP3",
+     "releaseDate": "2015-12-01",
+     "eoas": "2018-10-09",
+     "eol": "2018-10-09",
+     "latest": "11.0.6614.2 CU10+QFE"
+    },
+    {
+     "releaseCycle": "12.0-sp1",
+     "releaseLabel": "2014 '__CODENAME__' SP1",
+     "releaseDate": "2015-04-14",
+     "eoas": "2017-10-10",
+     "eol": "2017-10-10",
+     "latest": "12.0.4522.0 CU13"
+    },
+    {
+     "releaseCycle": "10.50-sp3",
+     "releaseLabel": "2008 R2 '__CODENAME__' SP3",
+     "releaseDate": "2014-07-07",
+     "eoas": "2014-07-08",
+     "eol": "2019-07-09",
+     "eoes": "2022-07-12",
+     "latest": "10.50.6785.2 GDR"
+    },
+    {
+     "releaseCycle": "10.0-sp4",
+     "releaseLabel": "2008 '__CODENAME__' SP4",
+     "releaseDate": "2014-07-07",
+     "eoas": "2014-07-08",
+     "eol": "2019-07-09",
+     "eoes": "2022-07-12",
+     "latest": "10.0.6814.4 CU17+GDR"
+    },
+    {
+     "releaseCycle": "11.0-sp2",
+     "releaseLabel": "2012 '__CODENAME__' SP2",
+     "releaseDate": "2014-06-10",
+     "eoas": "2017-01-10",
+     "eol": "2017-01-10",
+     "latest": "11.0.5678.0 CU16"
+    },
+    {
+     "releaseCycle": "12.0",
+     "releaseLabel": "2014 '__CODENAME__'",
+     "releaseDate": "2014-06-05",
+     "eoas": "2016-07-12",
+     "eol": "2016-07-12",
+     "latest": "12.0.2569.0 CU14"
+    },
+    {
+     "releaseCycle": "11.0-sp1",
+     "releaseLabel": "2012 '__CODENAME__' SP1",
+     "releaseDate": "2012-11-07",
+     "eoas": "2015-07-14",
+     "eol": "2015-07-14",
+     "latest": "11.0.3513.0 CU13+QFE"
+    },
+    {
+     "releaseCycle": "10.50-sp2",
+     "releaseLabel": "2008 R2 '__CODENAME__' SP2",
+     "releaseDate": "2012-07-26",
+     "eoas": "2015-10-13",
+     "eol": "2015-10-13",
+     "latest": "10.50.4339.0 CU13+QFE"
+    },
+    {
+     "releaseCycle": "11.0",
+     "releaseLabel": "2012 '__CODENAME__'",
+     "releaseDate": "2012-05-20",
+     "eoas": "2014-01-14",
+     "eol": "2014-01-14",
+     "latest": "11.0.2424.0 CU11"
+    },
+    {
+     "releaseCycle": "10.00-sp3",
+     "releaseLabel": "2008 '__CODENAME__' SP3",
+     "releaseDate": "2011-10-06",
+     "eoas": "2015-10-13",
+     "eol": "2015-10-13",
+     "latest": "10.00.5861 CU16+QFE"
+    },
+    {
+     "releaseCycle": "10.50-sp1",
+     "releaseLabel": "2008 R2 '__CODENAME__' SP1",
+     "releaseDate": "2011-07-12",
+     "eoas": "2013-10-08",
+     "eol": "2013-10-08",
+     "latest": "10.50.2881.0 CU14"
+    },
+    {
+     "releaseCycle": "9.0-sp4",
+     "releaseLabel": "2005 '__CODENAME__' SP4",
+     "releaseDate": "2010-12-13",
+     "eoas": "2011-04-12",
+     "eol": "2016-04-12",
+     "latest": "9.0.5324.0 QFE"
+    },
+    {
+     "releaseCycle": "10.00-sp2",
+     "releaseLabel": "2008 '__CODENAME__' SP2",
+     "releaseDate": "2010-09-24",
+     "eoas": "2012-10-09",
+     "eol": "2012-10-09",
+     "latest": "10.00.4371 CU10+QFE"
+    },
+    {
+     "releaseCycle": "10.50-r2",
+     "releaseLabel": "2008 '__CODENAME__' R2",
+     "releaseDate": "2010-07-20",
+     "eoas": "2012-07-10",
+     "eol": "2012-07-10",
+     "latest": "10.50.1815.0 CU13"
+    },
+    {
+     "releaseCycle": "10.00-sp1",
+     "releaseLabel": "2008 '__CODENAME__' SP1",
+     "releaseDate": "2009-03-31",
+     "eoas": "2011-10-11",
+     "eol": "2011-10-11",
+     "latest": "10.00.2850 CU16"
+    },
+    {
+     "releaseCycle": "9.00-sp3",
+     "releaseLabel": "2005 '__CODENAME__' SP3",
+     "releaseDate": "2008-12-15",
+     "eoas": "2012-01-10",
+     "eol": "2012-01-10",
+     "latest": "9.00.4309 CU11"
+    },
+    {
+     "releaseCycle": "10.00",
+     "releaseLabel": "2008 '__CODENAME__'",
+     "releaseDate": "2008-11-06",
+     "eoas": "2010-04-13",
+     "eol": "2010-04-13",
+     "latest": "10.00.1835 CU10"
+    },
+    {
+     "releaseCycle": "9.00-sp2",
+     "releaseLabel": "2005 '__CODENAME__' SP2",
+     "releaseDate": "2007-02-19",
+     "eoas": "2010-01-12",
+     "eol": "2010-01-12",
+     "latest": "9.00.3325 CU13"
+    },
+    {
+     "releaseCycle": "9.0-sp1",
+     "releaseLabel": "2005 '__CODENAME__' SP1",
+     "releaseDate": "2006-04-18",
+     "eoas": "2008-04-08",
+     "eol": "2008-04-08",
+     "latest": "9.0.2233"
+    },
+    {
+     "releaseCycle": "9.0",
+     "releaseLabel": "2005 '__CODENAME__'",
+     "releaseDate": "2006-01-14",
+     "eoas": "2007-07-10",
+     "eol": "2007-07-10",
+     "latest": "9.0.1399"
+    },
+    {
+     "releaseCycle": "8.0-sp4",
+     "releaseLabel": "2000 '__CODENAME__' SP4",
+     "releaseDate": "2005-05-06",
+     "eoas": "2008-04-08",
+     "eol": "2013-04-09",
+     "latest": "8.0.2305 QFE"
+    },
+    {
+     "releaseCycle": "7.0-sp4",
+     "releaseLabel": "7.0 '__CODENAME__' SP4",
+     "releaseDate": "2002-04-26",
+     "eoas": "2005-12-31",
+     "eol": "2011-01-11",
+     "latest": "7.0.1152"
+    },
+    {
+     "releaseCycle": "6.50-sp5a",
+     "releaseLabel": "6.5 '__CODENAME__' SP5a",
+     "releaseDate": "1998-12-24",
+     "eoas": "2002-01-01",
+     "eol": "2002-01-01",
+     "latest": "6.50.480"
+    },
+    {
+     "releaseCycle": "6.0-sp3",
+     "releaseLabel": "6.0 '__CODENAME__' SP3",
+     "releaseDate": "1995-06-13",
+     "eoas": "1999-03-31",
+     "eol": "1999-03-31",
+     "latest": "6.0.151"
+    }
+   ]
+  },
+  "msexchange": {
+   "title": "Microsoft Exchange",
+   "releases": [
+    {
+     "releaseCycle": "subscription",
+     "releaseLabel": "Subscription Edition SU11",
+     "releaseDate": "2025-07-01",
+     "eoas": false,
+     "eol": false,
+     "latest": "15.2.2562.57"
+    },
+    {
+     "releaseCycle": "2019",
+     "releaseLabel": "2019 CU15 SU5",
+     "releaseDate": "2018-10-22",
+     "eoas": "2024-01-09",
+     "eol": "2025-10-14",
+     "eoes": "2026-11-01",
+     "latest": "15.2.1544.36"
+    },
+    {
+     "releaseCycle": "2016",
+     "releaseLabel": "2016 CU23 SU19",
+     "releaseDate": "2015-10-01",
+     "eoas": "2020-10-13",
+     "eol": "2025-10-14",
+     "eoes": "2026-11-01",
+     "latest": "15.1.2507.61"
+    },
+    {
+     "releaseCycle": "2013",
+     "releaseLabel": "2013 CU23 SU21",
+     "releaseDate": "2013-01-09",
+     "eoas": "2018-04-10",
+     "eol": "2023-04-11",
+     "latest": "15.0.1497.48"
+    },
+    {
+     "releaseCycle": "2010",
+     "releaseLabel": "2010 SP3 UR32",
+     "releaseDate": "2009-11-09",
+     "eoas": "2015-01-13",
+     "eol": "2020-10-13",
+     "latest": "14.3.513.0"
+    },
+    {
+     "releaseCycle": "2007",
+     "releaseLabel": "2007 SP3 UR23",
+     "releaseDate": "2007-03-08",
+     "eoas": "2012-04-10",
+     "eol": "2017-04-11",
+     "latest": "8.3.517.0"
+    },
+    {
+     "releaseCycle": "2003",
+     "releaseLabel": "2003 SP2",
+     "releaseDate": "2003-09-28",
+     "eoas": "2009-04-14",
+     "eol": "2014-04-08",
+     "latest": "6.5.7654.4"
+    },
+    {
+     "releaseCycle": "2000",
+     "releaseLabel": "2000 SP3",
+     "releaseDate": "2000-11-29",
+     "eoas": "2005-12-31",
+     "eol": "2011-01-11",
+     "latest": "6.0.6620.7"
+    },
+    {
+     "releaseCycle": "5.5",
+     "releaseLabel": "5.5 SP4",
+     "releaseDate": "1998-02-03",
+     "eoas": "2003-12-31",
+     "eol": "2006-01-10",
+     "latest": "5.5.2653"
+    },
+    {
+     "releaseCycle": "5.0",
+     "releaseLabel": "5.0 SP2",
+     "releaseDate": "1997-05-23",
+     "eoas": "2003-12-31",
+     "eol": "2006-01-10",
+     "latest": "5.0.1460"
+    },
+    {
+     "releaseCycle": "4.0",
+     "releaseLabel": "4.0 SP5",
+     "releaseDate": "1996-06-11",
+     "eoas": true,
+     "eol": true,
+     "latest": "4.0.996"
+    }
+   ]
+  },
+  "dotnet": {
+   "title": "Microsoft .NET",
+   "releases": [
+    {
+     "releaseCycle": "11",
+     "releaseDate": "2026-11-10",
+     "eol": "2028-11-14",
+     "latest": "11.0.0"
+    },
+    {
+     "releaseCycle": "10",
+     "releaseDate": "2025-11-11",
+     "eol": "2028-11-14",
+     "latest": "10.0.15",
+     "lts": true
+    },
+    {
+     "releaseCycle": "9",
+     "releaseDate": "2024-11-12",
+     "eol": "2026-11-10",
+     "latest": "9.0.23"
+    },
+    {
+     "releaseCycle": "8",
+     "releaseDate": "2023-11-14",
+     "eol": "2026-11-10",
+     "latest": "8.0.34",
+     "lts": true
+    },
+    {
+     "releaseCycle": "7",
+     "releaseDate": "2022-11-08",
+     "eol": "2024-05-14",
+     "latest": "7.0.20"
+    },
+    {
+     "releaseCycle": "6",
+     "releaseDate": "2021-11-08",
+     "eol": "2024-11-12",
+     "latest": "6.0.36",
+     "lts": true
+    },
+    {
+     "releaseCycle": "5",
+     "releaseDate": "2020-11-10",
+     "eol": "2022-05-10",
+     "latest": "5.0.17"
+    },
+    {
+     "releaseCycle": "3.1",
+     "releaseLabel": "Core __RELEASE_CYCLE__",
+     "releaseDate": "2019-12-03",
+     "eol": "2022-12-13",
+     "latest": "3.1.32",
+     "lts": true
+    },
+    {
+     "releaseCycle": "3.0",
+     "releaseLabel": "Core __RELEASE_CYCLE__",
+     "releaseDate": "2019-09-23",
+     "eol": "2020-03-03",
+     "latest": "3.0.3"
+    },
+    {
+     "releaseCycle": "2.2",
+     "releaseLabel": "Core __RELEASE_CYCLE__",
+     "releaseDate": "2018-12-04",
+     "eol": "2019-12-23",
+     "latest": "2.2.8"
+    },
+    {
+     "releaseCycle": "2.1",
+     "releaseLabel": "Core __RELEASE_CYCLE__",
+     "releaseDate": "2018-05-30",
+     "eol": "2021-08-21",
+     "latest": "2.1.30",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2.0",
+     "releaseLabel": "Core __RELEASE_CYCLE__",
+     "releaseDate": "2017-08-14",
+     "eol": "2018-10-01",
+     "latest": "2.0.9"
+    },
+    {
+     "releaseCycle": "1.1",
+     "releaseLabel": "Core __RELEASE_CYCLE__",
+     "releaseDate": "2016-11-16",
+     "eol": "2019-06-27",
+     "latest": "1.1.13"
+    },
+    {
+     "releaseCycle": "1.0",
+     "releaseLabel": "Core __RELEASE_CYCLE__",
+     "releaseDate": "2016-06-27",
+     "eol": "2019-06-27",
+     "latest": "1.0.16"
+    }
+   ]
+  },
+  "dotnetfx": {
+   "title": "Microsoft .NET Framework",
+   "releases": [
+    {
+     "releaseCycle": "4.8.1",
+     "releaseDate": "2022-08-09",
+     "eol": false
+    },
+    {
+     "releaseCycle": "4.8",
+     "releaseDate": "2019-04-18",
+     "eol": false
+    },
+    {
+     "releaseCycle": "4.7.2",
+     "releaseDate": "2018-04-30",
+     "eol": false
+    },
+    {
+     "releaseCycle": "4.7.1",
+     "releaseDate": "2017-10-17",
+     "eol": false
+    },
+    {
+     "releaseCycle": "4.7",
+     "releaseDate": "2017-04-05",
+     "eol": false
+    },
+    {
+     "releaseCycle": "4.6.2",
+     "releaseDate": "2016-08-02",
+     "eol": "2027-01-12"
+    },
+    {
+     "releaseCycle": "4.6.1",
+     "releaseDate": "2015-11-30",
+     "eol": "2022-04-26"
+    },
+    {
+     "releaseCycle": "4.6",
+     "releaseDate": "2015-07-20",
+     "eol": "2022-04-26"
+    },
+    {
+     "releaseCycle": "4.5.2",
+     "releaseDate": "2014-05-05",
+     "eol": "2022-04-26"
+    },
+    {
+     "releaseCycle": "4.5.1",
+     "releaseDate": "2013-10-17",
+     "eol": "2016-01-12"
+    },
+    {
+     "releaseCycle": "4.5",
+     "releaseDate": "2012-08-15",
+     "eol": "2016-01-12"
+    },
+    {
+     "releaseCycle": "4.0",
+     "releaseDate": "2010-04-12",
+     "eol": "2016-01-12"
+    },
+    {
+     "releaseCycle": "3.5-sp1",
+     "releaseLabel": "3.5 SP1",
+     "releaseDate": "2007-11-19",
+     "eol": "2029-01-09"
+    }
+   ]
+  },
+  "powershell": {
+   "title": "Microsoft PowerShell",
+   "releases": [
+    {
+     "releaseCycle": "7.7",
+     "releaseDate": "2026-11-10",
+     "eol": "2028-11-14",
+     "latest": "7.7.0"
+    },
+    {
+     "releaseCycle": "7.6",
+     "releaseDate": "2026-03-18",
+     "eol": "2028-11-14",
+     "latest": "7.6.10",
+     "lts": true
+    },
+    {
+     "releaseCycle": "7.5",
+     "releaseDate": "2025-01-23",
+     "eol": "2026-11-10",
+     "latest": "7.5.13"
+    },
+    {
+     "releaseCycle": "7.4",
+     "releaseDate": "2023-11-16",
+     "eol": "2026-11-10",
+     "latest": "7.4.22",
+     "lts": true
+    },
+    {
+     "releaseCycle": "7.3",
+     "releaseDate": "2022-11-09",
+     "eol": "2024-05-08",
+     "latest": "7.3.12"
+    },
+    {
+     "releaseCycle": "7.2",
+     "releaseDate": "2021-11-08",
+     "eol": "2024-11-08",
+     "latest": "7.2.24",
+     "lts": true
+    },
+    {
+     "releaseCycle": "7.1",
+     "releaseDate": "2020-11-11",
+     "eol": "2022-05-08",
+     "latest": "7.1.7"
+    },
+    {
+     "releaseCycle": "7.0",
+     "releaseDate": "2020-03-04",
+     "eol": "2022-12-03",
+     "latest": "7.0.13",
+     "lts": true
+    },
+    {
+     "releaseCycle": "6.2",
+     "releaseDate": "2019-03-29",
+     "eol": "2020-09-04",
+     "latest": "6.2.7"
+    },
+    {
+     "releaseCycle": "6.1",
+     "releaseDate": "2018-09-13",
+     "eol": "2019-09-28",
+     "latest": "6.1.6"
+    },
+    {
+     "releaseCycle": "6.0",
+     "releaseDate": "2018-01-20",
+     "eol": "2019-02-13",
+     "latest": "6.0.5"
+    }
+   ]
+  },
+  "visual-studio": {
+   "title": "Microsoft Visual Studio",
+   "releases": [
+    {
+     "releaseCycle": "18.12",
+     "releaseDate": "2026-11-10",
+     "eol": false,
+     "latest": "18.12.1"
+    },
+    {
+     "releaseCycle": "18.11",
+     "releaseDate": "2026-10-13",
+     "eol": "2028-11-14",
+     "latest": "18.11.4",
+     "lts": true
+    },
+    {
+     "releaseCycle": "18.10",
+     "releaseDate": "2026-09-08",
+     "eol": "2026-10-13",
+     "latest": "18.10.4"
+    },
+    {
+     "releaseCycle": "18.9",
+     "releaseDate": "2026-08-11",
+     "eol": "2026-09-08",
+     "latest": "18.9.3"
+    },
+    {
+     "releaseCycle": "18.8",
+     "releaseDate": "2026-07-14",
+     "eol": "2026-08-11",
+     "latest": "18.8.3"
+    },
+    {
+     "releaseCycle": "18.7",
+     "releaseDate": "2026-06-09",
+     "eol": "2026-07-14",
+     "latest": "18.7.4"
+    },
+    {
+     "releaseCycle": "18.6",
+     "releaseDate": "2026-05-12",
+     "eol": "2026-06-09",
+     "latest": "18.6.3"
+    },
+    {
+     "releaseCycle": "18.5",
+     "releaseDate": "2026-04-14",
+     "eol": "2026-05-12",
+     "latest": "18.5.3"
+    },
+    {
+     "releaseCycle": "18.4",
+     "releaseDate": "2026-03-10",
+     "eol": "2026-04-14",
+     "latest": "18.4.4"
+    },
+    {
+     "releaseCycle": "18.3",
+     "releaseDate": "2026-02-10",
+     "eol": "2026-03-10",
+     "latest": "18.3.3"
+    },
+    {
+     "releaseCycle": "18.2",
+     "releaseDate": "2026-01-13",
+     "eol": "2026-02-10",
+     "latest": "18.2.2"
+    },
+    {
+     "releaseCycle": "18.1",
+     "releaseDate": "2025-12-09",
+     "eol": "2026-01-13",
+     "latest": "18.1.1"
+    },
+    {
+     "releaseCycle": "18.0",
+     "releaseDate": "2025-11-11",
+     "eol": "2025-12-09",
+     "latest": "18.0.2"
+    },
+    {
+     "releaseCycle": "17.14",
+     "releaseDate": "2025-05-13",
+     "eol": "2032-01-13",
+     "latest": "17.14.45",
+     "lts": true
+    },
+    {
+     "releaseCycle": "17.13",
+     "releaseDate": "2025-02-11",
+     "eol": "2025-05-13",
+     "latest": "17.13.7"
+    },
+    {
+     "releaseCycle": "17.12",
+     "releaseDate": "2024-11-12",
+     "eol": "2026-07-14",
+     "latest": "17.12.22",
+     "lts": true
+    },
+    {
+     "releaseCycle": "17.11",
+     "releaseDate": "2024-08-13",
+     "eol": "2024-11-12",
+     "latest": "17.11.6"
+    },
+    {
+     "releaseCycle": "17.10",
+     "releaseDate": "2024-05-21",
+     "eol": "2026-01-13",
+     "latest": "17.10.21",
+     "lts": true
+    },
+    {
+     "releaseCycle": "17.9",
+     "releaseDate": "2024-02-13",
+     "eol": "2024-05-21",
+     "latest": "17.9.7"
+    },
+    {
+     "releaseCycle": "17.8",
+     "releaseDate": "2023-11-14",
+     "eol": "2025-07-08",
+     "latest": "17.8.23",
+     "lts": true
+    },
+    {
+     "releaseCycle": "17.7",
+     "releaseDate": "2023-08-08",
+     "eol": "2023-11-14",
+     "latest": "17.7.7"
+    },
+    {
+     "releaseCycle": "17.6",
+     "releaseDate": "2023-05-16",
+     "eol": "2025-01-14",
+     "latest": "17.6.22",
+     "lts": true
+    },
+    {
+     "releaseCycle": "17.5",
+     "releaseDate": "2023-02-21",
+     "eol": "2023-05-16",
+     "latest": "17.5.5"
+    },
+    {
+     "releaseCycle": "17.4",
+     "releaseDate": "2022-11-08",
+     "eol": "2024-07-09",
+     "latest": "17.4.21",
+     "lts": true
+    },
+    {
+     "releaseCycle": "17.3",
+     "releaseDate": "2022-08-09",
+     "eol": "2022-11-08",
+     "latest": "17.3.7"
+    },
+    {
+     "releaseCycle": "17.2",
+     "releaseDate": "2022-05-10",
+     "eol": "2024-01-09",
+     "latest": "17.2.23",
+     "lts": true
+    },
+    {
+     "releaseCycle": "17.1",
+     "releaseDate": "2022-02-15",
+     "eol": "2022-05-10",
+     "latest": "17.1.7"
+    },
+    {
+     "releaseCycle": "17.0",
+     "releaseDate": "2021-11-08",
+     "eol": "2023-07-11",
+     "latest": "17.0.23",
+     "lts": true
+    },
+    {
+     "releaseCycle": "16.11",
+     "releaseDate": "2021-08-10",
+     "eol": "2029-04-10",
+     "latest": "16.11.63"
+    },
+    {
+     "releaseCycle": "16.10",
+     "releaseDate": "2021-05-25",
+     "eol": "2021-08-10",
+     "latest": "16.10.4"
+    },
+    {
+     "releaseCycle": "16.9",
+     "releaseDate": "2021-03-02",
+     "eol": "2022-10-11",
+     "latest": "16.9.26"
+    },
+    {
+     "releaseCycle": "16.8",
+     "releaseDate": "2020-11-10",
+     "eol": "2021-03-09",
+     "latest": "16.8.7"
+    },
+    {
+     "releaseCycle": "16.7",
+     "releaseDate": "2020-08-05",
+     "eol": "2022-04-12",
+     "latest": "16.7.28"
+    },
+    {
+     "releaseCycle": "16.6",
+     "releaseDate": "2020-05-19",
+     "eol": "2020-08-05",
+     "latest": "16.6.5"
+    },
+    {
+     "releaseCycle": "16.5",
+     "releaseDate": "2020-03-16",
+     "eol": "2020-05-19",
+     "latest": "16.5.5"
+    },
+    {
+     "releaseCycle": "16.4",
+     "releaseDate": "2019-12-03",
+     "eol": "2021-10-12",
+     "latest": "16.4.27"
+    },
+    {
+     "releaseCycle": "16.3",
+     "releaseDate": "2019-09-23",
+     "eol": "2019-12-03",
+     "latest": "16.3.10"
+    },
+    {
+     "releaseCycle": "16.2",
+     "releaseDate": "2019-07-24",
+     "eol": "2019-09-23",
+     "latest": "16.2.5"
+    },
+    {
+     "releaseCycle": "16.1",
+     "releaseDate": "2019-05-21",
+     "eol": "2019-07-24",
+     "latest": "16.1.6"
+    },
+    {
+     "releaseCycle": "16.0",
+     "releaseDate": "2019-04-02",
+     "eol": "2021-01-12",
+     "latest": "16.0.22"
+    },
+    {
+     "releaseCycle": "15.9",
+     "releaseDate": "2018-11-13",
+     "eol": "2027-04-13",
+     "latest": "15.9.85"
+    },
+    {
+     "releaseCycle": "15.8",
+     "releaseDate": "2018-08-14",
+     "eol": "2018-11-13",
+     "latest": "15.8.9"
+    },
+    {
+     "releaseCycle": "15.7",
+     "releaseDate": "2018-05-07",
+     "eol": "2018-08-14",
+     "latest": "15.7.6"
+    },
+    {
+     "releaseCycle": "15.6",
+     "releaseDate": "2018-03-05",
+     "eol": "2018-05-07",
+     "latest": "15.6.7"
+    },
+    {
+     "releaseCycle": "15.5",
+     "releaseDate": "2017-12-04",
+     "eol": "2018-03-05",
+     "latest": "15.5.7"
+    },
+    {
+     "releaseCycle": "15.4",
+     "releaseDate": "2017-10-09",
+     "eol": "2017-12-04",
+     "latest": "15.4.5"
+    },
+    {
+     "releaseCycle": "15.3",
+     "releaseDate": "2017-08-14",
+     "eol": "2017-10-09",
+     "latest": "15.3.5"
+    },
+    {
+     "releaseCycle": "15.2",
+     "releaseDate": "2017-05-10",
+     "eol": "2017-08-14",
+     "latest": "15.2.6"
+    },
+    {
+     "releaseCycle": "15.1",
+     "releaseDate": "2017-04-05",
+     "eol": "2017-05-10",
+     "latest": "15.1.2"
+    },
+    {
+     "releaseCycle": "15.0",
+     "releaseDate": "2017-03-07",
+     "eol": "2020-01-14",
+     "latest": "15.0.28"
+    },
+    {
+     "releaseCycle": "14.0",
+     "releaseDate": "2015-07-20",
+     "eol": "2025-10-14",
+     "latest": "Update 3 + KB3165756"
+    },
+    {
+     "releaseCycle": "12.0",
+     "releaseDate": "2014-01-15",
+     "eol": "2024-04-09",
+     "latest": "Update 5"
+    },
+    {
+     "releaseCycle": "11.0",
+     "releaseDate": "2012-10-31",
+     "eol": "2023-01-10",
+     "latest": "Update 4"
+    },
+    {
+     "releaseCycle": "10.0",
+     "releaseDate": "2010-06-29",
+     "eol": "2020-07-14",
+     "latest": "Service Pack 1"
+    }
+   ]
+  },
+  "python": {
+   "title": "Python",
+   "releases": [
+    {
+     "releaseCycle": "3.15",
+     "releaseDate": "2026-10-09",
+     "eoas": "2028-10-09",
+     "eol": "2031-10-31",
+     "latest": "3.15.2"
+    },
+    {
+     "releaseCycle": "3.14",
+     "releaseDate": "2025-10-07",
+     "eoas": "2027-10-01",
+     "eol": "2030-10-31",
+     "latest": "3.14.10"
+    },
+    {
+     "releaseCycle": "3.13",
+     "releaseDate": "2024-10-07",
+     "eoas": "2026-10-01",
+     "eol": "2029-10-31",
+     "latest": "3.13.18"
+    },
+    {
+     "releaseCycle": "3.12",
+     "releaseDate": "2023-10-02",
+     "eoas": "2025-04-02",
+     "eol": "2028-10-31",
+     "latest": "3.12.16"
+    },
+    {
+     "releaseCycle": "3.11",
+     "releaseDate": "2022-10-24",
+     "eoas": "2024-04-01",
+     "eol": "2027-10-31",
+     "latest": "3.11.18"
+    },
+    {
+     "releaseCycle": "3.10",
+     "releaseDate": "2021-10-04",
+     "eoas": "2023-04-05",
+     "eol": "2026-10-01",
+     "latest": "3.10.22"
+    },
+    {
+     "releaseCycle": "3.9",
+     "releaseDate": "2020-10-05",
+     "eoas": "2022-05-17",
+     "eol": "2025-10-31",
+     "latest": "3.9.25"
+    },
+    {
+     "releaseCycle": "3.8",
+     "releaseDate": "2019-10-14",
+     "eoas": "2021-05-03",
+     "eol": "2024-10-07",
+     "latest": "3.8.20"
+    },
+    {
+     "releaseCycle": "3.7",
+     "releaseDate": "2018-06-27",
+     "eoas": "2020-06-27",
+     "eol": "2023-06-27",
+     "latest": "3.7.17"
+    },
+    {
+     "releaseCycle": "3.6",
+     "releaseDate": "2016-12-23",
+     "eoas": "2018-12-24",
+     "eol": "2021-12-23",
+     "latest": "3.6.15"
+    },
+    {
+     "releaseCycle": "3.5",
+     "releaseDate": "2015-09-13",
+     "eoas": true,
+     "eol": "2020-09-30",
+     "latest": "3.5.10"
+    },
+    {
+     "releaseCycle": "3.4",
+     "releaseDate": "2014-03-16",
+     "eoas": true,
+     "eol": "2019-03-18",
+     "latest": "3.4.10"
+    },
+    {
+     "releaseCycle": "3.3",
+     "releaseDate": "2012-09-29",
+     "eoas": true,
+     "eol": "2017-09-29",
+     "latest": "3.3.7"
+    },
+    {
+     "releaseCycle": "3.2",
+     "releaseDate": "2011-02-20",
+     "eoas": true,
+     "eol": "2016-02-20",
+     "latest": "3.2.6"
+    },
+    {
+     "releaseCycle": "2.7",
+     "releaseDate": "2010-07-03",
+     "eoas": true,
+     "eol": "2020-01-01",
+     "latest": "2.7.18"
+    },
+    {
+     "releaseCycle": "3.1",
+     "releaseDate": "2009-06-27",
+     "eoas": true,
+     "eol": "2012-04-09",
+     "latest": "3.1.5"
+    },
+    {
+     "releaseCycle": "3.0",
+     "releaseDate": "2008-12-03",
+     "eoas": true,
+     "eol": "2009-06-27",
+     "latest": "3.0.1"
+    },
+    {
+     "releaseCycle": "2.6",
+     "releaseDate": "2008-10-01",
+     "eoas": true,
+     "eol": "2013-10-29",
+     "latest": "2.6.9"
+    },
+    {
+     "releaseCycle": "2.5",
+     "releaseDate": "2006-09-19",
+     "eoas": true,
+     "eol": "2011-05-26",
+     "latest": "2.5.6"
+    },
+    {
+     "releaseCycle": "2.4",
+     "releaseDate": "2004-11-30",
+     "eoas": true,
+     "eol": "2008-12-19",
+     "latest": "2.4.6"
+    },
+    {
+     "releaseCycle": "2.3",
+     "releaseDate": "2003-07-29",
+     "eoas": true,
+     "eol": "2008-03-11",
+     "latest": "2.3.7"
+    },
+    {
+     "releaseCycle": "2.2",
+     "releaseDate": "2001-12-21",
+     "eoas": true,
+     "eol": "2003-05-30",
+     "latest": "2.2.3"
+    },
+    {
+     "releaseCycle": "2.1",
+     "releaseDate": "2001-04-17",
+     "eoas": true,
+     "eol": "2002-04-09",
+     "latest": "2.1.3"
+    }
+   ]
+  },
+  "nodejs": {
+   "title": "Node.js",
+   "releases": [
+    {
+     "releaseCycle": "26",
+     "releaseDate": "2026-05-05",
+     "eoas": "2027-10-27",
+     "eol": "2029-04-30",
+     "latest": "26.13.1",
+     "lts": "2026-10-28"
+    },
+    {
+     "releaseCycle": "25",
+     "releaseDate": "2025-10-15",
+     "eoas": "2026-04-01",
+     "eol": "2026-06-01",
+     "latest": "25.9.0"
+    },
+    {
+     "releaseCycle": "24",
+     "releaseDate": "2025-05-06",
+     "eoas": "2026-10-20",
+     "eol": "2028-04-30",
+     "latest": "24.22.3",
+     "lts": "2025-10-28"
+    },
+    {
+     "releaseCycle": "23",
+     "releaseDate": "2024-10-16",
+     "eoas": "2025-04-01",
+     "eol": "2025-06-01",
+     "latest": "23.11.1"
+    },
+    {
+     "releaseCycle": "22",
+     "releaseDate": "2024-04-24",
+     "eoas": "2025-10-21",
+     "eol": "2027-04-30",
+     "eoes": false,
+     "latest": "22.23.5",
+     "lts": "2024-10-29"
+    },
+    {
+     "releaseCycle": "21",
+     "releaseDate": "2023-10-17",
+     "eoas": "2024-04-01",
+     "eol": "2024-06-01",
+     "latest": "21.7.3"
+    },
+    {
+     "releaseCycle": "20",
+     "releaseDate": "2023-04-18",
+     "eoas": "2024-10-22",
+     "eol": "2026-04-30",
+     "eoes": false,
+     "latest": "20.20.2",
+     "lts": "2023-10-24"
+    },
+    {
+     "releaseCycle": "19",
+     "releaseDate": "2022-10-18",
+     "eoas": "2023-04-01",
+     "eol": "2023-06-01",
+     "latest": "19.9.0"
+    },
+    {
+     "releaseCycle": "18",
+     "releaseDate": "2022-04-19",
+     "eoas": "2023-10-18",
+     "eol": "2025-04-30",
+     "eoes": false,
+     "latest": "18.20.8",
+     "lts": "2022-10-25"
+    },
+    {
+     "releaseCycle": "17",
+     "releaseDate": "2021-10-19",
+     "eoas": "2022-04-01",
+     "eol": "2022-06-01",
+     "latest": "17.9.1"
+    },
+    {
+     "releaseCycle": "16",
+     "releaseDate": "2021-04-20",
+     "eoas": "2022-10-18",
+     "eol": "2023-09-11",
+     "eoes": false,
+     "latest": "16.20.2",
+     "lts": "2021-10-26"
+    },
+    {
+     "releaseCycle": "15",
+     "releaseDate": "2020-10-20",
+     "eoas": "2021-04-01",
+     "eol": "2021-06-01",
+     "latest": "15.14.0"
+    },
+    {
+     "releaseCycle": "14",
+     "releaseDate": "2020-04-21",
+     "eoas": "2021-10-19",
+     "eol": "2023-04-30",
+     "eoes": false,
+     "latest": "14.21.3",
+     "lts": "2020-10-27"
+    },
+    {
+     "releaseCycle": "13",
+     "releaseDate": "2019-10-22",
+     "eoas": "2020-04-01",
+     "eol": "2020-06-01",
+     "latest": "13.14.0"
+    },
+    {
+     "releaseCycle": "12",
+     "releaseDate": "2019-04-23",
+     "eoas": "2020-10-20",
+     "eol": "2022-04-30",
+     "eoes": false,
+     "latest": "12.22.12",
+     "lts": "2019-10-21"
+    },
+    {
+     "releaseCycle": "11",
+     "releaseDate": "2018-10-23",
+     "eoas": "2019-04-01",
+     "eol": "2019-06-30",
+     "latest": "11.15.0"
+    },
+    {
+     "releaseCycle": "10",
+     "releaseDate": "2018-04-24",
+     "eoas": "2020-05-19",
+     "eol": "2021-04-30",
+     "latest": "10.24.1",
+     "lts": "2018-10-30"
+    },
+    {
+     "releaseCycle": "9",
+     "releaseDate": "2017-10-31",
+     "eoas": "2018-06-30",
+     "eol": "2018-06-30",
+     "latest": "9.11.2"
+    },
+    {
+     "releaseCycle": "8",
+     "releaseDate": "2017-05-30",
+     "eoas": "2019-01-01",
+     "eol": "2019-12-31",
+     "latest": "8.17.0",
+     "lts": "2017-10-31"
+    },
+    {
+     "releaseCycle": "7",
+     "releaseDate": "2016-10-25",
+     "eoas": "2017-06-30",
+     "eol": "2017-06-30",
+     "latest": "7.10.1"
+    },
+    {
+     "releaseCycle": "6",
+     "releaseDate": "2016-04-26",
+     "eoas": "2018-04-30",
+     "eol": "2019-04-30",
+     "latest": "6.17.1",
+     "lts": "2016-10-18"
+    },
+    {
+     "releaseCycle": "5",
+     "releaseDate": "2015-10-30",
+     "eoas": "2016-06-30",
+     "eol": "2016-06-30",
+     "latest": "5.12.0"
+    },
+    {
+     "releaseCycle": "4",
+     "releaseDate": "2015-09-09",
+     "eoas": "2017-04-01",
+     "eol": "2018-04-30",
+     "latest": "4.9.1",
+     "lts": "2015-10-01"
+    },
+    {
+     "releaseCycle": "3",
+     "releaseDate": "2015-08-04",
+     "eoas": true,
+     "eol": true,
+     "latest": "3.3.1"
+    },
+    {
+     "releaseCycle": "2",
+     "releaseDate": "2015-05-04",
+     "eoas": true,
+     "eol": true,
+     "latest": "2.5.0"
+    },
+    {
+     "releaseCycle": "1",
+     "releaseDate": "2015-01-20",
+     "eoas": true,
+     "eol": true,
+     "latest": "1.8.4"
+    }
+   ]
+  },
+  "php": {
+   "title": "PHP",
+   "releases": [
+    {
+     "releaseCycle": "8.5",
+     "releaseDate": "2025-11-20",
+     "eoas": "2027-12-31",
+     "eol": "2029-12-31",
+     "latest": "8.5.12"
+    },
+    {
+     "releaseCycle": "8.4",
+     "releaseDate": "2024-11-21",
+     "eoas": "2026-12-31",
+     "eol": "2028-12-31",
+     "latest": "8.4.27"
+    },
+    {
+     "releaseCycle": "8.3",
+     "releaseDate": "2023-11-23",
+     "eoas": "2025-12-31",
+     "eol": "2027-12-31",
+     "latest": "8.3.36"
+    },
+    {
+     "releaseCycle": "8.2",
+     "releaseDate": "2022-12-08",
+     "eoas": "2024-12-31",
+     "eol": "2026-12-31",
+     "latest": "8.2.35"
+    },
+    {
+     "releaseCycle": "8.1",
+     "releaseDate": "2021-11-25",
+     "eoas": "2023-11-25",
+     "eol": "2025-12-31",
+     "latest": "8.1.34"
+    },
+    {
+     "releaseCycle": "8.0",
+     "releaseDate": "2020-11-26",
+     "eoas": "2022-11-26",
+     "eol": "2023-11-26",
+     "latest": "8.0.30"
+    },
+    {
+     "releaseCycle": "7.4",
+     "releaseDate": "2019-11-28",
+     "eoas": "2021-11-28",
+     "eol": "2022-11-28",
+     "latest": "7.4.33"
+    },
+    {
+     "releaseCycle": "7.3",
+     "releaseDate": "2018-12-06",
+     "eoas": "2020-12-06",
+     "eol": "2021-12-06",
+     "latest": "7.3.33"
+    },
+    {
+     "releaseCycle": "7.2",
+     "releaseDate": "2017-11-30",
+     "eoas": "2019-11-30",
+     "eol": "2020-11-30",
+     "latest": "7.2.34"
+    },
+    {
+     "releaseCycle": "7.1",
+     "releaseDate": "2016-12-01",
+     "eoas": "2018-12-01",
+     "eol": "2019-12-01",
+     "latest": "7.1.33"
+    },
+    {
+     "releaseCycle": "7.0",
+     "releaseDate": "2015-12-03",
+     "eoas": "2018-01-04",
+     "eol": "2019-01-10",
+     "latest": "7.0.33"
+    },
+    {
+     "releaseCycle": "5.6",
+     "releaseDate": "2014-08-28",
+     "eoas": "2017-01-19",
+     "eol": "2018-12-31",
+     "latest": "5.6.40"
+    },
+    {
+     "releaseCycle": "5.5",
+     "releaseDate": "2013-06-20",
+     "eoas": "2015-07-10",
+     "eol": "2016-07-21",
+     "latest": "5.5.38"
+    },
+    {
+     "releaseCycle": "5.4",
+     "releaseDate": "2012-03-01",
+     "eoas": "2014-09-14",
+     "eol": "2015-09-14",
+     "latest": "5.4.45"
+    },
+    {
+     "releaseCycle": "5.3",
+     "releaseDate": "2009-06-30",
+     "eoas": "2011-06-30",
+     "eol": "2014-08-14",
+     "latest": "5.3.29"
+    },
+    {
+     "releaseCycle": "5.2",
+     "releaseDate": "2006-11-02",
+     "eoas": "2008-11-02",
+     "eol": "2011-01-06",
+     "latest": "5.2.17"
+    },
+    {
+     "releaseCycle": "5.1",
+     "releaseDate": "2005-11-24",
+     "eoas": "2006-08-24",
+     "eol": "2006-08-24",
+     "latest": "5.1.6"
+    },
+    {
+     "releaseCycle": "4.4",
+     "releaseDate": "2005-07-11",
+     "eoas": "2007-12-31",
+     "eol": "2008-08-07",
+     "latest": "4.4.9"
+    },
+    {
+     "releaseCycle": "5.0",
+     "releaseDate": "2004-07-13",
+     "eoas": "2005-09-05",
+     "eol": "2005-09-05",
+     "latest": "5.0.5"
+    },
+    {
+     "releaseCycle": "4.3",
+     "releaseDate": "2002-12-27",
+     "eoas": "2005-03-31",
+     "eol": "2005-03-31",
+     "latest": "4.3.11"
+    },
+    {
+     "releaseCycle": "4.2",
+     "releaseDate": "2002-04-22",
+     "eoas": "2002-09-06",
+     "eol": "2002-09-06",
+     "latest": "4.2.3"
+    },
+    {
+     "releaseCycle": "4.1",
+     "releaseDate": "2001-12-10",
+     "eoas": "2002-03-12",
+     "eol": "2002-03-12",
+     "latest": "4.1.2"
+    },
+    {
+     "releaseCycle": "4.0",
+     "releaseDate": "2000-05-22",
+     "eoas": "2001-06-23",
+     "eol": "2001-06-23",
+     "latest": "4.0.6"
+    }
+   ]
+  },
+  "oracle-jdk": {
+   "title": "Oracle JDK",
+   "releases": [
+    {
+     "releaseCycle": "27",
+     "releaseDate": "2026-09-15",
+     "eol": "2027-03-31",
+     "latest": "27.0.1.0.3"
+    },
+    {
+     "releaseCycle": "26",
+     "releaseDate": "2026-03-17",
+     "eol": "2026-09-18",
+     "latest": "26.0.2.1"
+    },
+    {
+     "releaseCycle": "25",
+     "releaseDate": "2025-09-16",
+     "eol": "2030-09-30",
+     "eoes": "2033-09-30",
+     "latest": "25.0.5.0.3",
+     "lts": true
+    },
+    {
+     "releaseCycle": "24",
+     "releaseDate": "2025-03-18",
+     "eol": "2025-09-16",
+     "latest": "24.0.2"
+    },
+    {
+     "releaseCycle": "23",
+     "releaseDate": "2024-09-17",
+     "eol": "2025-03-18",
+     "latest": "23.0.2"
+    },
+    {
+     "releaseCycle": "22",
+     "releaseDate": "2024-03-19",
+     "eol": "2024-09-17",
+     "latest": "22.0.2"
+    },
+    {
+     "releaseCycle": "21",
+     "releaseDate": "2023-09-19",
+     "eol": "2028-09-30",
+     "eoes": "2031-09-30",
+     "latest": "21.0.13.0.3",
+     "lts": true
+    },
+    {
+     "releaseCycle": "20",
+     "releaseDate": "2023-03-21",
+     "eol": "2023-09-19",
+     "latest": "20.0.2"
+    },
+    {
+     "releaseCycle": "19",
+     "releaseDate": "2022-09-20",
+     "eol": "2023-03-21",
+     "latest": "19.0.2"
+    },
+    {
+     "releaseCycle": "18",
+     "releaseDate": "2022-03-22",
+     "eol": "2022-09-20",
+     "latest": "18.0.2.1"
+    },
+    {
+     "releaseCycle": "17",
+     "releaseDate": "2021-09-14",
+     "eol": "2026-09-30",
+     "eoes": "2029-09-30",
+     "latest": "17.0.21.0.3",
+     "lts": true
+    },
+    {
+     "releaseCycle": "16",
+     "releaseDate": "2021-03-16",
+     "eol": "2021-09-14",
+     "latest": "16.0.2"
+    },
+    {
+     "releaseCycle": "15",
+     "releaseDate": "2020-09-15",
+     "eol": "2021-03-16",
+     "latest": "15.0.2"
+    },
+    {
+     "releaseCycle": "14",
+     "releaseDate": "2020-03-17",
+     "eol": "2020-09-16",
+     "latest": "14.0.2"
+    },
+    {
+     "releaseCycle": "13",
+     "releaseDate": "2019-09-17",
+     "eol": "2020-03-17",
+     "latest": "13.0.2"
+    },
+    {
+     "releaseCycle": "12",
+     "releaseDate": "2019-03-19",
+     "eol": "2019-09-17",
+     "latest": "12.0.2"
+    },
+    {
+     "releaseCycle": "11",
+     "releaseDate": "2018-09-25",
+     "eol": "2023-09-30",
+     "eoes": "2032-01-31",
+     "latest": "11.0.33.0.3",
+     "lts": true
+    },
+    {
+     "releaseCycle": "10",
+     "releaseDate": "2018-03-20",
+     "eol": "2018-09-25",
+     "latest": "10.0.2"
+    },
+    {
+     "releaseCycle": "9",
+     "releaseDate": "2017-09-21",
+     "eol": "2018-03-20",
+     "latest": "9.0.4"
+    },
+    {
+     "releaseCycle": "8",
+     "releaseDate": "2014-03-18",
+     "eol": "2022-03-31",
+     "eoes": "2030-12-31",
+     "latest": "8u511b33",
+     "lts": true
+    },
+    {
+     "releaseCycle": "7",
+     "releaseDate": "2011-07-11",
+     "eol": "2019-07-31",
+     "eoes": "2022-07-19",
+     "latest": "7u351",
+     "lts": true
+    },
+    {
+     "releaseCycle": "6",
+     "releaseDate": "2006-12-12",
+     "eol": "2018-12-31",
+     "latest": "6u211"
+    },
+    {
+     "releaseCycle": "5",
+     "releaseDate": "2004-09-30",
+     "eol": "2009-10-30",
+     "latest": "5.0u85"
+    },
+    {
+     "releaseCycle": "1.4",
+     "releaseDate": "2002-02-13",
+     "eol": "2008-10-30",
+     "latest": "1.4.2_42"
+    },
+    {
+     "releaseCycle": "1.3",
+     "releaseDate": "2000-05-08",
+     "eol": "2006-03-31",
+     "latest": "1.3.1_32"
+    },
+    {
+     "releaseCycle": "1.2",
+     "releaseDate": "1998-12-04",
+     "eol": "2003-11-30",
+     "latest": "1.2.2_18"
+    },
+    {
+     "releaseCycle": "1.1",
+     "releaseDate": "1997-02-18",
+     "eol": "2002-10-09",
+     "latest": "1.1.8_010"
+    },
+    {
+     "releaseCycle": "1.0",
+     "releaseDate": "1996-01-23",
+     "eol": "1996-05-07",
+     "latest": "1.0.2"
+    }
+   ]
+  },
+  "eclipse-temurin": {
+   "title": "Eclipse Temurin",
+   "releases": [
+    {
+     "releaseCycle": "27",
+     "releaseDate": "2026-09-22",
+     "eol": "2027-03-23",
+     "latest": "27.0.1.0.2+1"
+    },
+    {
+     "releaseCycle": "26",
+     "releaseDate": "2026-03-23",
+     "eol": "2026-09-22",
+     "latest": "26.0.2.1+1"
+    },
+    {
+     "releaseCycle": "25",
+     "releaseDate": "2025-09-22",
+     "eol": "2031-09-30",
+     "latest": "25.0.5+8",
+     "lts": true
+    },
+    {
+     "releaseCycle": "24",
+     "releaseDate": "2025-03-20",
+     "eol": "2025-09-22",
+     "latest": "24.0.2+12"
+    },
+    {
+     "releaseCycle": "23",
+     "releaseDate": "2024-09-17",
+     "eol": "2025-03-18",
+     "latest": "23.0.2+7"
+    },
+    {
+     "releaseCycle": "22",
+     "releaseDate": "2024-03-20",
+     "eol": "2024-09-17",
+     "latest": "22.0.2+9"
+    },
+    {
+     "releaseCycle": "21",
+     "releaseDate": "2023-10-10",
+     "eol": "2029-12-31",
+     "latest": "21.0.13+9",
+     "lts": true
+    },
+    {
+     "releaseCycle": "20",
+     "releaseDate": "2023-03-23",
+     "eol": "2023-09-19",
+     "latest": "20.0.2+9"
+    },
+    {
+     "releaseCycle": "19",
+     "releaseDate": "2022-09-26",
+     "eol": "2023-03-31",
+     "latest": "19.0.2+7"
+    },
+    {
+     "releaseCycle": "18",
+     "releaseDate": "2022-03-24",
+     "eol": "2022-09-30",
+     "latest": "18.0.2.1+1"
+    },
+    {
+     "releaseCycle": "17",
+     "releaseDate": "2021-09-22",
+     "eol": "2027-10-31",
+     "latest": "17.0.21+9",
+     "lts": true
+    },
+    {
+     "releaseCycle": "11",
+     "releaseDate": "2021-08-01",
+     "eol": "2027-10-31",
+     "latest": "11.0.33+10",
+     "lts": true
+    },
+    {
+     "releaseCycle": "16",
+     "releaseDate": "2021-07-30",
+     "eol": "2021-09-30",
+     "latest": "16.0.2+7"
+    },
+    {
+     "releaseCycle": "8",
+     "releaseDate": "2021-07-29",
+     "eol": "2030-12-31",
+     "latest": "8u512-b09",
+     "lts": true
+    }
+   ]
+  },
+  "firefox": {
+   "title": "Firefox",
+   "releases": [
+    {
+     "releaseCycle": "160",
+     "releaseDate": "2026-11-10",
+     "eol": "2026-11-24",
+     "latest": "160.0.1"
+    },
+    {
+     "releaseCycle": "159",
+     "releaseDate": "2026-10-27",
+     "eol": "2026-11-10",
+     "latest": "159.0.1"
+    },
+    {
+     "releaseCycle": "158",
+     "releaseDate": "2026-10-13",
+     "eol": "2026-10-27",
+     "latest": "158.0.1"
+    },
+    {
+     "releaseCycle": "157",
+     "releaseDate": "2026-09-29",
+     "eol": "2026-10-13",
+     "latest": "157.0.1"
+    },
+    {
+     "releaseCycle": "156",
+     "releaseDate": "2026-09-15",
+     "eol": "2026-09-29",
+     "latest": "156.0.1"
+    },
+    {
+     "releaseCycle": "155",
+     "releaseDate": "2026-09-01",
+     "eol": "2026-09-15",
+     "latest": "155.0.1"
+    },
+    {
+     "releaseCycle": "154",
+     "releaseDate": "2026-08-18",
+     "eol": "2026-09-01",
+     "latest": "154.0.1"
+    },
+    {
+     "releaseCycle": "153",
+     "releaseDate": "2026-07-21",
+     "eol": false,
+     "latest": "153.7.0",
+     "lts": true
+    },
+    {
+     "releaseCycle": "152",
+     "releaseDate": "2026-06-16",
+     "eol": "2026-07-21",
+     "latest": "152.0.6"
+    },
+    {
+     "releaseCycle": "151",
+     "releaseDate": "2026-05-18",
+     "eol": "2026-06-16",
+     "latest": "151.0.4"
+    },
+    {
+     "releaseCycle": "150",
+     "releaseDate": "2026-04-21",
+     "eol": "2026-05-18",
+     "latest": "150.0.3"
+    },
+    {
+     "releaseCycle": "149",
+     "releaseDate": "2026-03-24",
+     "eol": "2026-04-21",
+     "latest": "149.0.2"
+    },
+    {
+     "releaseCycle": "148",
+     "releaseDate": "2026-02-24",
+     "eol": "2026-03-24",
+     "latest": "148.0.2"
+    },
+    {
+     "releaseCycle": "147",
+     "releaseDate": "2026-01-13",
+     "eol": "2026-02-24",
+     "latest": "147.0.4"
+    },
+    {
+     "releaseCycle": "146",
+     "releaseDate": "2025-12-09",
+     "eol": "2026-01-13",
+     "latest": "146.0.1"
+    },
+    {
+     "releaseCycle": "145",
+     "releaseDate": "2025-11-11",
+     "eol": "2025-12-09",
+     "latest": "145.0.2"
+    },
+    {
+     "releaseCycle": "144",
+     "releaseDate": "2025-10-14",
+     "eol": "2025-11-11",
+     "latest": "144.0.2"
+    },
+    {
+     "releaseCycle": "143",
+     "releaseDate": "2025-09-16",
+     "eol": "2025-10-14",
+     "latest": "143.0.4"
+    },
+    {
+     "releaseCycle": "142",
+     "releaseDate": "2025-08-19",
+     "eol": "2025-09-16",
+     "latest": "142.0.1"
+    },
+    {
+     "releaseCycle": "141",
+     "releaseDate": "2025-07-22",
+     "eol": "2025-08-19",
+     "latest": "141.0.3"
+    },
+    {
+     "releaseCycle": "140",
+     "releaseDate": "2025-06-24",
+     "eol": "2026-09-29",
+     "latest": "140.17.0",
+     "lts": true
+    },
+    {
+     "releaseCycle": "139",
+     "releaseDate": "2025-05-27",
+     "eol": "2025-06-24",
+     "latest": "139.0.4"
+    },
+    {
+     "releaseCycle": "138",
+     "releaseDate": "2025-04-29",
+     "eol": "2025-05-27",
+     "latest": "138.0.4"
+    },
+    {
+     "releaseCycle": "137",
+     "releaseDate": "2025-04-01",
+     "eol": "2025-04-29",
+     "latest": "137.0.2"
+    },
+    {
+     "releaseCycle": "136",
+     "releaseDate": "2025-03-04",
+     "eol": "2025-04-01",
+     "latest": "136.0.4"
+    },
+    {
+     "releaseCycle": "135",
+     "releaseDate": "2025-02-04",
+     "eol": "2025-03-04",
+     "latest": "135.0.1"
+    },
+    {
+     "releaseCycle": "134",
+     "releaseDate": "2025-01-07",
+     "eol": "2025-02-04",
+     "latest": "134.0.2"
+    },
+    {
+     "releaseCycle": "133",
+     "releaseDate": "2024-11-26",
+     "eol": "2025-01-07",
+     "latest": "133.0.3"
+    },
+    {
+     "releaseCycle": "132",
+     "releaseDate": "2024-10-29",
+     "eol": "2024-11-26",
+     "latest": "132.0.2"
+    },
+    {
+     "releaseCycle": "131",
+     "releaseDate": "2024-10-01",
+     "eol": "2024-10-29",
+     "latest": "131.0.3"
+    },
+    {
+     "releaseCycle": "130",
+     "releaseDate": "2024-09-03",
+     "eol": "2024-10-01",
+     "latest": "130.0.1"
+    },
+    {
+     "releaseCycle": "129",
+     "releaseDate": "2024-08-06",
+     "eol": "2024-09-03",
+     "latest": "129.0.2"
+    },
+    {
+     "releaseCycle": "128",
+     "releaseDate": "2024-07-09",
+     "eol": "2025-09-16",
+     "latest": "128.14.0",
+     "lts": true
+    },
+    {
+     "releaseCycle": "127",
+     "releaseDate": "2024-06-11",
+     "eol": "2024-07-09",
+     "latest": "127.0.2"
+    },
+    {
+     "releaseCycle": "126",
+     "releaseDate": "2024-05-14",
+     "eol": "2024-06-11",
+     "latest": "126.0.1"
+    },
+    {
+     "releaseCycle": "125",
+     "releaseDate": "2024-04-16",
+     "eol": "2024-05-14",
+     "latest": "125.0.3"
+    },
+    {
+     "releaseCycle": "124",
+     "releaseDate": "2024-03-19",
+     "eol": "2024-04-16",
+     "latest": "124.0.2"
+    },
+    {
+     "releaseCycle": "123",
+     "releaseDate": "2024-02-20",
+     "eol": "2024-03-19",
+     "latest": "123.0.1"
+    },
+    {
+     "releaseCycle": "122",
+     "releaseDate": "2024-01-23",
+     "eol": "2024-02-20",
+     "latest": "122.0.1"
+    },
+    {
+     "releaseCycle": "121",
+     "releaseDate": "2023-12-19",
+     "eol": "2024-01-23",
+     "latest": "121.0.1"
+    },
+    {
+     "releaseCycle": "120",
+     "releaseDate": "2023-11-21",
+     "eol": "2023-12-19",
+     "latest": "120.0.1"
+    },
+    {
+     "releaseCycle": "119",
+     "releaseDate": "2023-10-24",
+     "eol": "2023-11-21",
+     "latest": "119.0.1"
+    },
+    {
+     "releaseCycle": "118",
+     "releaseDate": "2023-09-26",
+     "eol": "2023-10-24",
+     "latest": "118.0.2"
+    },
+    {
+     "releaseCycle": "117",
+     "releaseDate": "2023-08-29",
+     "eol": "2023-09-26",
+     "latest": "117.0.1"
+    },
+    {
+     "releaseCycle": "116",
+     "releaseDate": "2023-08-01",
+     "eol": "2023-08-29",
+     "latest": "116.0.3"
+    },
+    {
+     "releaseCycle": "115",
+     "releaseDate": "2023-07-04",
+     "eol": "2027-03-31",
+     "latest": "115.45.0",
+     "lts": true
+    },
+    {
+     "releaseCycle": "114",
+     "releaseDate": "2023-06-06",
+     "eol": "2023-07-04",
+     "latest": "114.0.2"
+    },
+    {
+     "releaseCycle": "113",
+     "releaseDate": "2023-05-09",
+     "eol": "2023-06-06",
+     "latest": "113.0.2"
+    },
+    {
+     "releaseCycle": "112",
+     "releaseDate": "2023-04-11",
+     "eol": "2023-05-09",
+     "latest": "112.0.2"
+    },
+    {
+     "releaseCycle": "111",
+     "releaseDate": "2023-03-14",
+     "eol": "2023-04-11",
+     "latest": "111.0.1"
+    },
+    {
+     "releaseCycle": "110",
+     "releaseDate": "2023-02-14",
+     "eol": "2023-03-14",
+     "latest": "110.0.1"
+    },
+    {
+     "releaseCycle": "109",
+     "releaseDate": "2023-01-17",
+     "eol": "2023-02-14",
+     "latest": "109.0.1"
+    },
+    {
+     "releaseCycle": "108",
+     "releaseDate": "2022-12-13",
+     "eol": "2023-01-17",
+     "latest": "108.0.2"
+    },
+    {
+     "releaseCycle": "107",
+     "releaseDate": "2022-11-15",
+     "eol": "2022-12-13",
+     "latest": "107.0.1"
+    },
+    {
+     "releaseCycle": "106",
+     "releaseDate": "2022-10-18",
+     "eol": "2022-11-15",
+     "latest": "106.0.5"
+    },
+    {
+     "releaseCycle": "105",
+     "releaseDate": "2022-09-20",
+     "eol": "2022-10-18",
+     "latest": "105.0.3"
+    },
+    {
+     "releaseCycle": "104",
+     "releaseDate": "2022-08-23",
+     "eol": "2022-09-20",
+     "latest": "104.0.2"
+    },
+    {
+     "releaseCycle": "103",
+     "releaseDate": "2022-07-26",
+     "eol": "2022-08-23",
+     "latest": "103.0.2"
+    },
+    {
+     "releaseCycle": "102",
+     "releaseDate": "2022-06-28",
+     "eol": "2023-09-26",
+     "latest": "102.15.1",
+     "lts": true
+    },
+    {
+     "releaseCycle": "91",
+     "releaseDate": "2021-08-10",
+     "eol": "2022-09-20",
+     "latest": "91.13.0",
+     "lts": true
+    },
+    {
+     "releaseCycle": "78",
+     "releaseDate": "2020-06-30",
+     "eol": "2021-11-02",
+     "latest": "78.15.0",
+     "lts": true
+    }
+   ]
+  },
+  "openssl": {
+   "title": "OpenSSL",
+   "releases": [
+    {
+     "releaseCycle": "4.1",
+     "releaseDate": "2026-10-23",
+     "eol": "2027-11-23",
+     "latest": "4.1.0"
+    },
+    {
+     "releaseCycle": "4.0",
+     "releaseDate": "2026-04-14",
+     "eol": "2027-05-14",
+     "latest": "4.0.3"
+    },
+    {
+     "releaseCycle": "3.6",
+     "releaseDate": "2025-10-01",
+     "eol": "2026-11-01",
+     "latest": "3.6.5"
+    },
+    {
+     "releaseCycle": "3.5",
+     "releaseDate": "2025-04-08",
+     "eol": "2030-04-08",
+     "latest": "3.5.9",
+     "lts": true
+    },
+    {
+     "releaseCycle": "3.4",
+     "releaseDate": "2024-10-22",
+     "eol": "2026-10-22",
+     "latest": "3.4.8"
+    },
+    {
+     "releaseCycle": "3.3",
+     "releaseDate": "2024-04-09",
+     "eol": "2026-04-09",
+     "latest": "3.3.7"
+    },
+    {
+     "releaseCycle": "3.2",
+     "releaseDate": "2023-11-23",
+     "eol": "2025-11-23",
+     "latest": "3.2.6"
+    },
+    {
+     "releaseCycle": "3.1",
+     "releaseDate": "2023-03-14",
+     "eol": "2025-03-14",
+     "latest": "3.1.8"
+    },
+    {
+     "releaseCycle": "3.0",
+     "releaseDate": "2021-09-07",
+     "eol": "2026-09-07",
+     "eoes": false,
+     "latest": "3.0.22",
+     "lts": true
+    },
+    {
+     "releaseCycle": "1.1.1",
+     "releaseDate": "2018-09-11",
+     "eol": "2023-09-11",
+     "eoes": false,
+     "latest": "1.1.1w",
+     "lts": true
+    },
+    {
+     "releaseCycle": "1.1.0",
+     "releaseDate": "2016-08-25",
+     "eol": "2019-09-11",
+     "latest": "1.1.0l"
+    },
+    {
+     "releaseCycle": "1.0.2",
+     "releaseDate": "2015-01-22",
+     "eol": "2019-12-31",
+     "eoes": false,
+     "latest": "1.0.2u",
+     "lts": true
+    },
+    {
+     "releaseCycle": "1.0.1",
+     "releaseDate": "2012-03-14",
+     "eol": "2016-12-31",
+     "latest": "1.0.1u"
+    },
+    {
+     "releaseCycle": "1.0.0",
+     "releaseDate": "2010-03-29",
+     "eol": "2015-12-31",
+     "latest": "1.0.0t"
+    },
+    {
+     "releaseCycle": "0.9.8",
+     "releaseDate": "2005-07-05",
+     "eol": "2015-12-31",
+     "latest": "0.9.8zh"
+    }
+   ]
+  },
+  "apache-http-server": {
+   "title": "Apache HTTP Server",
+   "releases": [
+    {
+     "releaseCycle": "2.4",
+     "releaseDate": "2012-02-21",
+     "eol": false,
+     "latest": "2.4.71"
+    },
+    {
+     "releaseCycle": "2.2",
+     "releaseDate": "2005-12-01",
+     "eol": "2017-07-11",
+     "latest": "2.2.34"
+    },
+    {
+     "releaseCycle": "2.0",
+     "releaseDate": "2002-04-05",
+     "eol": "2013-07-10",
+     "latest": "2.0.65"
+    },
+    {
+     "releaseCycle": "1.3",
+     "releaseDate": "1998-06-01",
+     "eol": "2010-02-03",
+     "latest": "1.3.42"
+    }
+   ]
+  },
+  "tomcat": {
+   "title": "Apache Tomcat",
+   "releases": [
+    {
+     "releaseCycle": "11.0",
+     "releaseDate": "2024-10-03",
+     "eol": false,
+     "latest": "11.0.29"
+    },
+    {
+     "releaseCycle": "10.1",
+     "releaseDate": "2022-09-23",
+     "eol": false,
+     "latest": "10.1.62"
+    },
+    {
+     "releaseCycle": "10.0",
+     "releaseDate": "2020-12-03",
+     "eol": "2022-10-31",
+     "latest": "10.0.27"
+    },
+    {
+     "releaseCycle": "9.0",
+     "releaseDate": "2017-09-27",
+     "eol": "2027-03-31",
+     "latest": "9.0.124"
+    },
+    {
+     "releaseCycle": "8.5",
+     "releaseDate": "2016-03-17",
+     "eol": "2024-03-31",
+     "latest": "8.5.100"
+    },
+    {
+     "releaseCycle": "8.0",
+     "releaseDate": "2014-01-29",
+     "eol": "2018-06-30",
+     "latest": "8.0.53"
+    },
+    {
+     "releaseCycle": "7",
+     "releaseDate": "2010-06-13",
+     "eol": "2021-03-31",
+     "latest": "7.0.109"
+    },
+    {
+     "releaseCycle": "6",
+     "releaseDate": "2006-10-21",
+     "eol": "2016-12-31",
+     "latest": "6.0.53"
+    },
+    {
+     "releaseCycle": "5",
+     "releaseDate": "2003-09-06",
+     "eol": "2012-09-30",
+     "latest": "5.5.36"
+    }
+   ]
+  },
+  "mysql": {
+   "title": "MySQL",
+   "releases": [
+    {
+     "releaseCycle": "26.10",
+     "releaseDate": "2026-10-20",
+     "eoas": false,
+     "eol": false,
+     "latest": "26.10.0"
+    },
+    {
+     "releaseCycle": "26.7",
+     "releaseDate": "2026-07-28",
+     "eoas": "2026-10-20",
+     "eol": "2026-10-20",
+     "latest": "26.7.1"
+    },
+    {
+     "releaseCycle": "9.7",
+     "releaseDate": "2026-04-21",
+     "eoas": "2031-04-30",
+     "eol": "2034-04-30",
+     "latest": "9.7.4",
+     "lts": true
+    },
+    {
+     "releaseCycle": "9.6",
+     "releaseDate": "2026-01-20",
+     "eoas": "2026-04-21",
+     "eol": "2026-04-21",
+     "latest": "9.6.1"
+    },
+    {
+     "releaseCycle": "9.5",
+     "releaseDate": "2025-10-21",
+     "eoas": "2026-01-20",
+     "eol": "2026-01-20",
+     "latest": "9.5.2"
+    },
+    {
+     "releaseCycle": "9.4",
+     "releaseDate": "2025-07-22",
+     "eoas": "2025-10-21",
+     "eol": "2025-10-21",
+     "latest": "9.4.2"
+    },
+    {
+     "releaseCycle": "9.3",
+     "releaseDate": "2025-04-15",
+     "eoas": "2025-07-22",
+     "eol": "2025-07-22",
+     "latest": "9.3.2"
+    },
+    {
+     "releaseCycle": "9.2",
+     "releaseDate": "2025-01-21",
+     "eoas": "2025-04-15",
+     "eol": "2025-04-15",
+     "latest": "9.2.2"
+    },
+    {
+     "releaseCycle": "9.1",
+     "releaseDate": "2024-10-15",
+     "eoas": "2025-01-21",
+     "eol": "2025-01-21",
+     "latest": "9.1.2"
+    },
+    {
+     "releaseCycle": "9.0",
+     "releaseDate": "2024-07-01",
+     "eoas": "2024-10-15",
+     "eol": "2024-10-15",
+     "latest": "9.0.1"
+    },
+    {
+     "releaseCycle": "8.4",
+     "releaseDate": "2024-04-30",
+     "eoas": "2029-04-30",
+     "eol": "2032-04-30",
+     "latest": "8.4.13",
+     "lts": true
+    },
+    {
+     "releaseCycle": "8.3",
+     "releaseDate": "2024-01-16",
+     "eoas": "2024-04-30",
+     "eol": "2024-04-30",
+     "latest": "8.3.0"
+    },
+    {
+     "releaseCycle": "8.2",
+     "releaseDate": "2023-10-25",
+     "eoas": "2024-01-16",
+     "eol": "2024-01-16",
+     "latest": "8.2.0"
+    },
+    {
+     "releaseCycle": "8.1",
+     "releaseDate": "2023-07-18",
+     "eoas": "2023-10-25",
+     "eol": "2023-10-25",
+     "latest": "8.1.0"
+    },
+    {
+     "releaseCycle": "8.0",
+     "releaseDate": "2018-04-19",
+     "eoas": "2025-04-30",
+     "eol": "2026-04-30",
+     "latest": "8.0.46",
+     "lts": "2023-07-18"
+    },
+    {
+     "releaseCycle": "5.7",
+     "releaseDate": "2015-10-09",
+     "eoas": "2020-10-31",
+     "eol": "2023-10-31",
+     "latest": "5.7.44"
+    },
+    {
+     "releaseCycle": "5.6",
+     "releaseDate": "2013-02-01",
+     "eoas": "2018-02-28",
+     "eol": "2021-02-28",
+     "latest": "5.6.51"
+    },
+    {
+     "releaseCycle": "5.5",
+     "releaseDate": "2010-12-03",
+     "eoas": "2015-12-31",
+     "eol": "2018-12-31",
+     "latest": "5.5.63"
+    },
+    {
+     "releaseCycle": "5.1",
+     "releaseDate": "2008-12-08",
+     "eoas": "2013-12-31",
+     "eol": "2013-12-31",
+     "latest": "5.1.73"
+    },
+    {
+     "releaseCycle": "5.0",
+     "releaseDate": "2005-10-24",
+     "eoas": "2011-12-31",
+     "eol": "2011-12-31",
+     "latest": "5.0.96"
+    },
+    {
+     "releaseCycle": "4.1",
+     "releaseDate": "2004-10-23",
+     "eoas": "2006-12-31",
+     "eol": "2009-12-31",
+     "latest": "4.1.24"
+    },
+    {
+     "releaseCycle": "4.0",
+     "releaseDate": "2003-03-15",
+     "eoas": "2006-09-30",
+     "eol": "2008-09-30",
+     "latest": "4.0.30"
+    },
+    {
+     "releaseCycle": "3.23",
+     "releaseDate": "2001-01-17",
+     "eoas": "2006-07-31",
+     "eol": "2006-12-31",
+     "latest": "3.23.58"
+    }
+   ]
+  },
+  "postgresql": {
+   "title": "PostgreSQL",
+   "releases": [
+    {
+     "releaseCycle": "18",
+     "releaseDate": "2025-09-25",
+     "eol": "2030-11-14",
+     "latest": "18.7"
+    },
+    {
+     "releaseCycle": "17",
+     "releaseDate": "2024-09-26",
+     "eol": "2029-11-08",
+     "latest": "17.12"
+    },
+    {
+     "releaseCycle": "16",
+     "releaseDate": "2023-09-14",
+     "eol": "2028-11-09",
+     "latest": "16.16"
+    },
+    {
+     "releaseCycle": "15",
+     "releaseDate": "2022-10-13",
+     "eol": "2027-11-11",
+     "latest": "15.20"
+    },
+    {
+     "releaseCycle": "14",
+     "releaseDate": "2021-09-30",
+     "eol": "2026-11-12",
+     "latest": "14.25"
+    },
+    {
+     "releaseCycle": "13",
+     "releaseDate": "2020-09-24",
+     "eol": "2025-11-13",
+     "latest": "13.23"
+    },
+    {
+     "releaseCycle": "12",
+     "releaseDate": "2019-10-03",
+     "eol": "2024-11-21",
+     "latest": "12.22"
+    },
+    {
+     "releaseCycle": "11",
+     "releaseDate": "2018-10-18",
+     "eol": "2023-11-09",
+     "latest": "11.22"
+    },
+    {
+     "releaseCycle": "10",
+     "releaseDate": "2017-10-05",
+     "eol": "2022-11-10",
+     "latest": "10.23"
+    },
+    {
+     "releaseCycle": "9.6",
+     "releaseDate": "2016-09-29",
+     "eol": "2021-11-11",
+     "latest": "9.6.24"
+    },
+    {
+     "releaseCycle": "9.5",
+     "releaseDate": "2016-01-07",
+     "eol": "2021-02-11",
+     "latest": "9.5.25"
+    },
+    {
+     "releaseCycle": "9.4",
+     "releaseDate": "2014-12-18",
+     "eol": "2020-02-13",
+     "latest": "9.4.26"
+    },
+    {
+     "releaseCycle": "9.3",
+     "releaseDate": "2013-09-09",
+     "eol": "2018-11-08",
+     "latest": "9.3.25"
+    },
+    {
+     "releaseCycle": "9.2",
+     "releaseDate": "2012-09-10",
+     "eol": "2017-11-09",
+     "latest": "9.2.24"
+    },
+    {
+     "releaseCycle": "9.1",
+     "releaseDate": "2011-09-12",
+     "eol": "2016-10-27",
+     "latest": "9.1.24"
+    },
+    {
+     "releaseCycle": "9.0",
+     "releaseDate": "2010-09-20",
+     "eol": "2015-10-08",
+     "latest": "9.0.23"
+    },
+    {
+     "releaseCycle": "8.4",
+     "releaseDate": "2009-07-01",
+     "eol": "2014-07-24",
+     "latest": "8.4.22"
+    },
+    {
+     "releaseCycle": "8.3",
+     "releaseDate": "2008-02-04",
+     "eol": "2013-02-07",
+     "latest": "8.3.23"
+    },
+    {
+     "releaseCycle": "8.2",
+     "releaseDate": "2006-12-05",
+     "eol": "2011-12-05",
+     "latest": "8.2.23"
+    },
+    {
+     "releaseCycle": "8.1",
+     "releaseDate": "2005-11-08",
+     "eol": "2010-11-08",
+     "latest": "8.1.23"
+    },
+    {
+     "releaseCycle": "8.0",
+     "releaseDate": "2005-01-19",
+     "eol": "2010-10-01",
+     "latest": "8.0.26"
+    },
+    {
+     "releaseCycle": "7.4",
+     "releaseDate": "2003-11-17",
+     "eol": "2010-10-01",
+     "latest": "7.4.30"
+    },
+    {
+     "releaseCycle": "7.3",
+     "releaseDate": "2002-11-27",
+     "eol": "2007-11-27",
+     "latest": "7.3.21"
+    },
+    {
+     "releaseCycle": "7.2",
+     "releaseDate": "2002-02-04",
+     "eol": "2007-02-04",
+     "latest": "7.2.8"
+    },
+    {
+     "releaseCycle": "7.1",
+     "releaseDate": "2001-04-13",
+     "eol": "2006-04-13",
+     "latest": "7.1.3"
+    },
+    {
+     "releaseCycle": "7.0",
+     "releaseDate": "2000-05-08",
+     "eol": "2005-05-08",
+     "latest": "7.0.3"
+    },
+    {
+     "releaseCycle": "6.5",
+     "releaseDate": "1999-06-09",
+     "eol": "2004-06-09",
+     "latest": "6.5.3"
+    },
+    {
+     "releaseCycle": "6.4",
+     "releaseDate": "1998-10-30",
+     "eol": "2003-10-30",
+     "latest": "6.4.2"
+    },
+    {
+     "releaseCycle": "6.3",
+     "releaseDate": "1998-03-01",
+     "eol": "2003-03-01",
+     "latest": "6.3.2"
+    },
+    {
+     "releaseCycle": "6.2",
+     "releaseDate": "1997-10-02",
+     "eol": true,
+     "latest": "6.2.1"
+    },
+    {
+     "releaseCycle": "6.1",
+     "releaseDate": "1997-06-08",
+     "eol": true,
+     "latest": "6.1.1"
+    },
+    {
+     "releaseCycle": "6.0",
+     "releaseDate": "1997-01-29",
+     "eol": true,
+     "latest": "6.0"
+    }
+   ]
+  },
+  "internet-explorer": {
+   "title": "Internet Explorer",
+   "releases": [
+    {
+     "releaseCycle": "11",
+     "releaseDate": "2013-11-13",
+     "eol": "2022-06-14"
+    },
+    {
+     "releaseCycle": "11-ltsb",
+     "releaseLabel": "11 LTSB",
+     "releaseDate": "2013-11-13",
+     "eol": "2031-10-14"
+    },
+    {
+     "releaseCycle": "11-ltsc",
+     "releaseLabel": "11 LTSC",
+     "releaseDate": "2013-11-13",
+     "eol": "2031-10-14"
+    },
+    {
+     "releaseCycle": "11-server",
+     "releaseLabel": "11 Server",
+     "releaseDate": "2013-11-13",
+     "eol": "2031-10-14"
+    },
+    {
+     "releaseCycle": "11-embedded",
+     "releaseLabel": "11 Embedded",
+     "releaseDate": "2013-11-13",
+     "eol": "2031-10-14"
+    },
+    {
+     "releaseCycle": "10",
+     "releaseDate": "2012-10-30",
+     "eol": "2020-01-31"
+    },
+    {
+     "releaseCycle": "9",
+     "releaseDate": "2011-03-15",
+     "eol": "2016-01-12"
+    },
+    {
+     "releaseCycle": "8",
+     "releaseDate": "2009-06-17",
+     "eol": "2016-01-12"
+    },
+    {
+     "releaseCycle": "7",
+     "releaseDate": "2006-10-18",
+     "eol": "2023-10-10"
+    }
+   ]
+  },
+  "veeam-backup-and-replication": {
+   "title": "Veeam Backup & Replication",
+   "releases": [
+    {
+     "releaseCycle": "13",
+     "releaseDate": "2025-09-03",
+     "eoas": "2028-11-30",
+     "eol": "2028-11-30",
+     "latest": "13.1.2.57"
+    },
+    {
+     "releaseCycle": "12",
+     "releaseDate": "2023-01-30",
+     "eoas": "2025-09-03",
+     "eol": "2027-02-28",
+     "latest": "12.3.2.4934"
+    },
+    {
+     "releaseCycle": "11",
+     "releaseDate": "2021-02-11",
+     "eoas": "2023-02-01",
+     "eol": "2024-02-01",
+     "latest": "11.0.1.1261-P20240304"
+    },
+    {
+     "releaseCycle": "10",
+     "releaseDate": "2020-02-04",
+     "eoas": "2021-02-01",
+     "eol": "2023-02-01",
+     "latest": "10.0.1.4854-P20220304"
+    },
+    {
+     "releaseCycle": "9.5",
+     "releaseDate": "2016-11-16",
+     "eoas": "2020-02-01",
+     "eol": "2022-01-01",
+     "latest": "9.5.4.2866"
+    },
+    {
+     "releaseCycle": "9.0",
+     "releaseDate": "2016-01-12",
+     "eoas": true,
+     "eol": true,
+     "latest": "9.0.0.1715"
+    },
+    {
+     "releaseCycle": "8.0",
+     "releaseDate": "2014-11-06",
+     "eoas": true,
+     "eol": true,
+     "latest": "8.0.0.2084"
+    },
+    {
+     "releaseCycle": "7.0",
+     "releaseDate": "2013-08-20",
+     "eoas": true,
+     "eol": true,
+     "latest": "7.0.0.871"
+    },
+    {
+     "releaseCycle": "6.5",
+     "releaseDate": "2012-10-09",
+     "eoas": true,
+     "eol": true,
+     "latest": "6.5.0.144"
+    },
+    {
+     "releaseCycle": "6.1",
+     "releaseDate": "2012-06-04",
+     "eoas": true,
+     "eol": true,
+     "latest": "6.1.0.205"
+    },
+    {
+     "releaseCycle": "6.0",
+     "releaseDate": "2011-08-22",
+     "eoas": true,
+     "eol": true,
+     "latest": "6.0.0.181"
+    },
+    {
+     "releaseCycle": "5.0",
+     "releaseDate": "2010-08-30",
+     "eoas": true,
+     "eol": true,
+     "latest": "5.0.2.230"
+    },
+    {
+     "releaseCycle": "4.0",
+     "releaseDate": "2009-10-29",
+     "eoas": true,
+     "eol": true,
+     "latest": "4.1.2.125"
+    },
+    {
+     "releaseCycle": "3.0",
+     "releaseDate": "2009-10-21",
+     "eoas": true,
+     "eol": true,
+     "latest": "3.0.1.251"
+    },
+    {
+     "releaseCycle": "2.0",
+     "releaseDate": "2008-07-30",
+     "eoas": true,
+     "eol": true,
+     "latest": "2.0.0.152"
+    },
+    {
+     "releaseCycle": "1.0",
+     "releaseDate": "2008-02-26",
+     "eoas": true,
+     "eol": true,
+     "latest": "1.0.1.76"
+    }
+   ]
+  },
+  "vmware-esxi": {
+   "title": "VMware ESXi",
+   "releases": [
+    {
+     "releaseCycle": "9.1",
+     "releaseDate": "2026-05-12",
+     "eol": "2028-08-12",
+     "latest": "9.1.1.0"
+    },
+    {
+     "releaseCycle": "9.0",
+     "releaseDate": "2025-06-17",
+     "eol": "2027-09-17",
+     "latest": "9.0.2.0100"
+    },
+    {
+     "releaseCycle": "8.0",
+     "releaseDate": "2022-10-11",
+     "eol": "2027-10-11",
+     "latest": "8.0 Update 3k"
+    },
+    {
+     "releaseCycle": "7.0",
+     "releaseDate": "2020-04-02",
+     "eol": "2025-10-02",
+     "latest": "7.0 Update 3w"
+    },
+    {
+     "releaseCycle": "6.7",
+     "releaseDate": "2018-04-17",
+     "eol": "2022-10-15",
+     "latest": "6.7 Update 3w"
+    },
+    {
+     "releaseCycle": "6.5",
+     "releaseDate": "2016-11-15",
+     "eol": "2022-10-15",
+     "latest": "6.5 ESXi650-202403001"
+    },
+    {
+     "releaseCycle": "6.0",
+     "releaseDate": "2015-03-12",
+     "eol": "2020-03-12",
+     "latest": "6.0 EP 25"
+    },
+    {
+     "releaseCycle": "5.5",
+     "releaseDate": "2013-09-19",
+     "eol": "2018-09-19",
+     "latest": "5.5 Update 3k"
+    },
+    {
+     "releaseCycle": "5.1",
+     "releaseDate": "2012-08-27",
+     "eol": "2016-08-24",
+     "latest": "5.1 Update 3d"
+    },
+    {
+     "releaseCycle": "5.0",
+     "releaseDate": "2011-07-12",
+     "eol": "2016-08-24",
+     "latest": "5.0 Update 3g"
+    }
+   ]
+  },
+  "citrix-vad": {
+   "title": "Citrix Virtual Apps and Desktops",
+   "releases": [
+    {
+     "releaseCycle": "2607",
+     "releaseDate": "2026-08-18",
+     "eoas": "2029-08-17",
+     "eol": "2029-08-17",
+     "latest": "2607",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2603",
+     "releaseDate": "2026-04-30",
+     "eoas": "2026-10-30",
+     "eol": "2027-10-30",
+     "latest": "2603"
+    },
+    {
+     "releaseCycle": "2511",
+     "releaseDate": "2025-12-29",
+     "eoas": "2026-06-29",
+     "eol": "2027-06-29",
+     "latest": "2511 Update 3"
+    },
+    {
+     "releaseCycle": "2507",
+     "releaseDate": "2025-08-19",
+     "eoas": "2028-08-18",
+     "eol": "2028-08-18",
+     "eoes": "2033-08-18",
+     "latest": "2507 CU2",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2503",
+     "releaseDate": "2025-04-29",
+     "eoas": "2025-10-29",
+     "eol": "2026-10-29",
+     "latest": "2503"
+    },
+    {
+     "releaseCycle": "2411",
+     "releaseDate": "2024-12-03",
+     "eoas": "2025-06-03",
+     "eol": "2026-06-03",
+     "latest": "2411"
+    },
+    {
+     "releaseCycle": "2407",
+     "releaseDate": "2024-07-30",
+     "eoas": "2024-12-31",
+     "eol": "2025-12-31",
+     "latest": "2407"
+    },
+    {
+     "releaseCycle": "2402",
+     "releaseDate": "2024-04-14",
+     "eoas": "2029-04-15",
+     "eol": "2029-04-15",
+     "eoes": "2034-04-15",
+     "latest": "2402 CU4 Update 1",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2311",
+     "releaseDate": "2023-12-21",
+     "eoas": "2024-04-20",
+     "eol": "2025-06-20",
+     "latest": "2311"
+    },
+    {
+     "releaseCycle": "2308",
+     "releaseDate": "2023-09-14",
+     "eoas": "2024-03-14",
+     "eol": "2025-03-14",
+     "latest": "2308"
+    },
+    {
+     "releaseCycle": "2305",
+     "releaseDate": "2023-05-31",
+     "eoas": "2023-11-30",
+     "eol": "2024-11-30",
+     "latest": "2305"
+    },
+    {
+     "releaseCycle": "2303",
+     "releaseDate": "2023-03-20",
+     "eoas": "2023-09-20",
+     "eol": "2024-09-20",
+     "latest": "2303"
+    },
+    {
+     "releaseCycle": "2212",
+     "releaseDate": "2022-12-19",
+     "eoas": "2023-06-19",
+     "eol": "2024-06-19",
+     "latest": "2212"
+    },
+    {
+     "releaseCycle": "2209",
+     "releaseDate": "2022-09-29",
+     "eoas": "2023-03-29",
+     "eol": "2024-03-29",
+     "latest": "2209"
+    },
+    {
+     "releaseCycle": "2206",
+     "releaseDate": "2022-06-28",
+     "eoas": "2022-12-28",
+     "eol": "2023-12-28",
+     "latest": "2206"
+    },
+    {
+     "releaseCycle": "2203",
+     "releaseDate": "2022-03-23",
+     "eoas": "2027-03-23",
+     "eol": "2027-03-23",
+     "eoes": "2032-03-23",
+     "latest": "2203 CU7 Update 4",
+     "lts": true
+    },
+    {
+     "releaseCycle": "2112",
+     "releaseDate": "2021-12-13",
+     "eoas": "2022-06-14",
+     "eol": "2023-06-14",
+     "latest": "2112"
+    },
+    {
+     "releaseCycle": "2109",
+     "releaseDate": "2021-09-27",
+     "eoas": "2022-03-27",
+     "eol": "2023-03-27",
+     "latest": "2109"
+    },
+    {
+     "releaseCycle": "2106",
+     "releaseDate": "2021-06-16",
+     "eoas": "2021-12-16",
+     "eol": "2022-12-16",
+     "latest": "2106"
+    },
+    {
+     "releaseCycle": "2103",
+     "releaseDate": "2021-03-17",
+     "eoas": "2021-09-17",
+     "eol": "2022-09-17",
+     "latest": "2103"
+    },
+    {
+     "releaseCycle": "2012",
+     "releaseDate": "2020-12-14",
+     "eoas": "2021-06-14",
+     "eol": "2022-06-14",
+     "latest": "2012"
+    },
+    {
+     "releaseCycle": "2009",
+     "releaseDate": "2020-09-29",
+     "eoas": "2021-03-29",
+     "eol": "2022-03-29",
+     "latest": "2009"
+    },
+    {
+     "releaseCycle": "2006",
+     "releaseDate": "2020-06-17",
+     "eoas": "2020-12-17",
+     "eol": "2021-12-17",
+     "latest": "2006"
+    },
+    {
+     "releaseCycle": "2003",
+     "releaseDate": "2020-03-26",
+     "eoas": "2020-09-26",
+     "eol": "2021-09-26",
+     "latest": "2003"
+    },
+    {
+     "releaseCycle": "1912",
+     "releaseDate": "2019-12-18",
+     "eoas": "2024-12-18",
+     "eol": "2024-12-18",
+     "eoes": "2029-12-18",
+     "latest": "1912 CU10",
+     "lts": true
+    },
+    {
+     "releaseCycle": "7.15",
+     "releaseLabel": "XenDesktop __RELEASE_CYCLE__",
+     "releaseDate": "2017-08-15",
+     "eoas": "2022-08-15",
+     "eol": "2022-08-15",
+     "eoes": "2027-08-15",
+     "latest": "7.15 CU9",
+     "lts": true
+    }
+   ]
+  }
+ }
+}

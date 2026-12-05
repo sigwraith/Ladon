@@ -1,0 +1,15 @@
+# Secrets
+nvd_key.txt
+
+# Scan results (may contain real device data)
+output/
+
+# Local caches
+data/.nvd_cache.json
+data/msrc/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db

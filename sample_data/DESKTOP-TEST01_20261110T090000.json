@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "collected_at": "2026-11-10T09:00:00+00:00",
+  "device_tag": "DEMO-PC01",
+  "os": {
+    "system": "Windows",
+    "machine": "AMD64",
+    "hostname": "DESKTOP-TEST01",
+    "product": "Windows 10 Pro",
+    "edition": "Professional",
+    "installation_type": "Client",
+    "feature_release": "22H2",
+    "build": "19045",
+    "ubr": 3803,
+    "full_build": "10.0.19045.3803"
+  },
+  "software": [
+    {
+      "name": "7-Zip 19.00",
+      "version": "19.00",
+      "publisher": "Igor Pavlov",
+      "installed": null
+    },
+    {
+      "name": "Apache HTTP Server",
+      "version": "2.4.49",
+      "publisher": "Apache Software Foundation",
+      "installed": null
+    },
+    {
+      "name": "Google Chrome",
+      "version": "118.0.5993.70",
+      "publisher": "Google LLC",
+      "installed": null
+    },
+    {
+      "name": "Mozilla Firefox",
+      "version": "118.0.1",
+      "publisher": "Mozilla",
+      "installed": null
+    },
+    {
+      "name": "OpenSSL",
+      "version": "1.1.1k",
+      "publisher": "OpenSSL Software Foundation",
+      "installed": null
+    },
+    {
+      "name": "PuTTY release 0.76",
+      "version": "0.76",
+      "publisher": "Simon Tatham",
+      "installed": null
+    },
+    {
+      "name": "VLC media player",
+      "version": "3.0.17.4",
+      "publisher": "VideoLAN",
+      "installed": null
+    },
+    {
+      "name": "WinRAR 6.02",
+      "version": "6.02",
+      "publisher": "win.rar GmbH",
+      "installed": null
+    },
+    {
+      "name": "Zoom",
+      "version": "5.15.2",
+      "publisher": "Zoom Video Communications, Inc.",
+      "installed": null
+    },
+    {
+      "name": "Python 3.8.10 (64-bit)",
+      "version": "3.8.10",
+      "publisher": "Python Software Foundation",
+      "installed": null
+    },
+    {
+      "name": "Microsoft Office Professional Plus 2016",
+      "version": "16.0.4266.1001",
+      "publisher": "Microsoft Corporation",
+      "installed": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Apache2.4",
+      "display_name": "Apache HTTP Server 2.4",
+      "state": "RUNNING"
+    },
+    {
+      "name": "wuauserv",
+      "display_name": "Windows Update",
+      "state": "RUNNING"
+    },
+    {
+      "name": "RemoteRegistry",
+      "display_name": "Remote Registry",
+      "state": "RUNNING"
+    }
+  ],
+  "listening_ports": [
+    {
+      "proto": "TCP",
+      "address": "0.0.0.0",
+      "port": "80",
+      "pid": "4120",
+      "process": "httpd.exe",
+      "exposed": true
+    },
+    {
+      "proto": "TCP",
+      "address": "0.0.0.0",
+      "port": "443",
+      "pid": "4120",
+      "process": "httpd.exe",
+      "exposed": true
+    },
+    {
+      "proto": "TCP",
+      "address": "0.0.0.0",
+      "port": "3389",
+      "pid": "988",
+      "process": "svchost.exe",
+      "exposed": true
+    },
+    {
+      "proto": "TCP",
+      "address": "0.0.0.0",
+      "port": "445",
+      "pid": "4",
+      "process": "System",
+      "exposed": true
+    }
+  ],
+  "criticality": "high",
+  "hotfixes": [
+    {
+      "kb": "KB5033372",
+      "type": "Security Update",
+      "installed_on": "2023-12-13"
+    },
+    {
+      "kb": "KB5032907",
+      "type": "Update",
+      "installed_on": "2023-12-13"
+    }
+  ],
+  "security": {
+    "smb1_enabled": true,
+    "rdp_enabled": true,
+    "rdp_nla": false,
+    "firewall": [
+      {
+        "profile": "Domain",
+        "enabled": true
+      },
+      {
+        "profile": "Private",
+        "enabled": true
+      },
+      {
+        "profile": "Public",
+        "enabled": false
+      }
+    ],
+    "defender": {
+      "realtime": true,
+      "antivirus": true,
+      "signature_age_days": 9,
+      "tamper": false
+    },
+    "antivirus": [
+      {
+        "name": "Windows Defender",
+        "state": 397568
+      }
+    ],
+    "bitlocker_os": "Off",
+    "uac_enabled": true,
+    "local_admins": [
+      {
+        "name": "DESKTOP-TEST01\\Administrator",
+        "source": "Local",
+        "type": "User"
+      },
+      {
+        "name": "DESKTOP-TEST01\\reception",
+        "source": "Local",
+        "type": "User"
+      },
+      {
+        "name": "DESKTOP-TEST01\\itsupport",
+        "source": "Local",
+        "type": "User"
+      }
+    ],
+    "guest_enabled": false,
+    "llmnr_disabled": false,
+    "secure_boot": true,
+    "min_password_length": 0,
+    "is_admin": true
+  }
+}
